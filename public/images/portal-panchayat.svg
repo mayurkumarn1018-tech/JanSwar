@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#FDF0E2" />
+  <circle cx="110" cy="86" r="42" fill="#E7F2EB" />
+
+  <!-- Soft rural horizon -->
+  <path d="M0 290 Q200 250 400 284 T640 268 L640 400 L0 400 Z" fill="#EFE2CE" />
+  <path d="M0 326 Q280 302 640 326 L640 400 L0 400 Z" fill="#C86416" fill-opacity="0.16" />
+
+  <!-- Gram Panchayat Bhavan -->
+  <rect x="86" y="176" width="234" height="136" rx="8" fill="#FAF7F0" stroke="#8F4108" stroke-width="3" />
+  <path d="M68 180 L203 114 L338 180 Z" fill="#1B5E3A" />
+  <path d="M84 180 L203 125 L322 180" stroke="#E7F2EB" stroke-width="3" stroke-opacity="0.5" />
+  <!-- Pillars -->
+  <rect x="112" y="196" width="14" height="116" rx="3" fill="#E5DAC8" />
+  <rect x="196" y="196" width="14" height="116" rx="3" fill="#E5DAC8" />
+  <rect x="280" y="196" width="14" height="116" rx="3" fill="#E5DAC8" />
+  <!-- Center emblem & arch doorway -->
+  <circle cx="203" cy="154" r="13" fill="#C86416" />
+  <path d="M180 312 V248 C180 234 226 234 226 248 V312 Z" fill="#8F4108" />
+
+  <!-- Neem tree beside Panchayat -->
+  <path d="M56 322 V238" stroke="#5E4632" stroke-width="8" stroke-linecap="round" />
+  <circle cx="56" cy="212" r="34" fill="#1B5E3A" fill-opacity="0.88" />
+  <circle cx="34" cy="226" r="24" fill="#2B7A4B" fill-opacity="0.88" />
+  <circle cx="78" cy="228" r="22" fill="#2B7A4B" fill-opacity="0.88" />
+
+  <!-- Organized Action & Timeline Clipboard -->
+  <rect x="358" y="88" width="208" height="258" rx="18" fill="#FFFFFF" stroke="#8F4108" stroke-width="3" />
+  <rect x="420" y="74" width="84" height="28" rx="10" fill="#1B5E3A" />
+  <circle cx="462" cy="88" r="5" fill="#FAF7F0" />
+
+  <!-- Row 1: Received & Categorized -->
+  <rect x="382" y="128" width="160" height="48" rx="10" fill="#E7F2EB" />
+  <circle cx="406" cy="152" r="12" fill="#1B5E3A" />
+  <path d="M401 152 L405 156 L412 148" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="428" y="143" width="96" height="8" rx="4" fill="#1B5E3A" />
+  <rect x="428" y="157" width="66" height="6" rx="3" fill="#434E47" fill-opacity="0.55" />
+
+  <!-- Row 2: Assigned -->
+  <rect x="382" y="190" width="160" height="48" rx="10" fill="#FDF0E2" />
+  <circle cx="406" cy="214" r="12" fill="#C86416" />
+  <path d="M406 208 V215 L411 218" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+  <rect x="428" y="205" width="92" height="8" rx="4" fill="#8F4108" />
+  <rect x="428" y="219" width="74" height="6" rx="3" fill="#434E47" fill-opacity="0.55" />
+
+  <!-- Row 3: Action Logged -->
+  <rect x="382" y="252" width="160" height="48" rx="10" fill="#E7F2EB" />
+  <circle cx="406" cy="276" r="12" fill="#1B5E3A" />
+  <path d="M401 276 L405 280 L412 272" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="428" y="267" width="88" height="8" rx="4" fill="#1B5E3A" />
+  <rect x="428" y="281" width="58" height="6" rx="3" fill="#434E47" fill-opacity="0.55" />
+</svg>

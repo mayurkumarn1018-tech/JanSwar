@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#E7F2EB" />
+  <circle cx="520" cy="86" r="46" fill="#FDF0E2" />
+  <circle cx="520" cy="86" r="30" fill="#E99A4E" fill-opacity="0.45" />
+
+  <!-- Soft hills and village ground -->
+  <path d="M0 285 Q180 235 360 272 T640 255 L640 400 L0 400 Z" fill="#CFE4D6" />
+  <path d="M0 322 Q240 295 450 325 T640 315 L640 400 L0 400 Z" fill="#1B5E3A" fill-opacity="0.18" />
+
+  <!-- Traditional tiled-roof rural Karnataka home -->
+  <rect x="64" y="210" width="144" height="92" rx="6" fill="#FAF7F0" stroke="#1B5E3A" stroke-width="3" />
+  <path d="M50 216 L136 160 L222 216 Z" fill="#C86416" />
+  <path d="M62 216 L136 170 L210 216" stroke="#8F4108" stroke-width="3" />
+  <rect x="116" y="246" width="38" height="56" rx="4" fill="#8F4108" />
+  <rect x="78" y="238" width="24" height="24" rx="3" fill="#E7F2EB" stroke="#1B5E3A" stroke-width="2.5" />
+
+  <!-- Coconut palm -->
+  <path d="M245 305 Q258 220 248 145" stroke="#5E4632" stroke-width="9" stroke-linecap="round" />
+  <path d="M248 145 Q205 130 184 156" stroke="#1B5E3A" stroke-width="8" stroke-linecap="round" />
+  <path d="M248 145 Q214 110 198 118" stroke="#2B7A4B" stroke-width="7" stroke-linecap="round" />
+  <path d="M248 145 Q288 122 308 146" stroke="#1B5E3A" stroke-width="8" stroke-linecap="round" />
+  <path d="M248 145 Q275 106 296 112" stroke="#2B7A4B" stroke-width="7" stroke-linecap="round" />
+
+  <!-- Village water tap / infrastructure focus -->
+  <rect x="148" y="318" width="132" height="16" rx="8" fill="#1B5E3A" fill-opacity="0.22" />
+  <path d="M188 320 V282 H214" stroke="#1B5E3A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="218" cy="296" r="5" fill="#246A9E" />
+  <circle cx="218" cy="312" r="4" fill="#246A9E" fill-opacity="0.7" />
+
+  <!-- Citizen Smartphone with Camera + Voice Wave -->
+  <rect x="348" y="88" width="166" height="272" rx="24" fill="#1D241F" />
+  <rect x="360" y="108" width="142" height="224" rx="14" fill="#FAF7F0" />
+  <rect x="406" y="96" width="50" height="5" rx="2.5" fill="#434E47" />
+
+  <!-- Photo viewfinder card inside phone -->
+  <rect x="374" y="124" width="114" height="84" rx="10" fill="#E7F2EB" stroke="#1B5E3A" stroke-width="2.5" />
+  <circle cx="431" cy="166" r="20" fill="#FFFFFF" stroke="#1B5E3A" stroke-width="3" />
+  <circle cx="431" cy="166" r="9" fill="#C86416" />
+
+  <!-- Voice wave indicator -->
+  <rect x="374" y="222" width="114" height="44" rx="10" fill="#FDF0E2" stroke="#EFC79F" stroke-width="2" />
+  <path d="M394 244 V244 M404 236 V252 M414 231 V257 M424 238 V250 M434 233 V255 M444 239 V249 M454 244 V244" stroke="#C86416" stroke-width="4.5" stroke-linecap="round" />
+
+  <!-- Big friendly green submit bar -->
+  <rect x="374" y="280" width="114" height="36" rx="10" fill="#1B5E3A" />
+  <path d="M420 298 L428 306 L444 290" stroke="#FAF7F0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

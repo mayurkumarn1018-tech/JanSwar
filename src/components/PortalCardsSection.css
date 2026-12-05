@@ -1,0 +1,331 @@
+.portals-section {
+  background-color: var(--color-bg);
+}
+
+.portals-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .portals-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1080px) {
+  .portals-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.portal-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top-width: 5px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.portal-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.portal-card--citizen {
+  border-top-color: var(--color-citizen);
+}
+
+.portal-card--panchayat {
+  border-top-color: var(--color-panchayat);
+}
+
+.portal-card--journalist {
+  border-top-color: var(--color-journalist);
+}
+
+.portal-card-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background-color: var(--color-bg-alt);
+  overflow: hidden;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.portal-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.portal-badge {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.portal-card-media .portal-badge {
+  position: absolute;
+  top: var(--space-3);
+  left: var(--space-3);
+  box-shadow: var(--shadow-sm);
+}
+
+.portal-badge--citizen {
+  background-color: var(--color-citizen-soft);
+  color: var(--color-citizen);
+  border: 1px solid var(--color-primary-border);
+}
+
+.portal-badge--panchayat {
+  background-color: var(--color-panchayat-soft);
+  color: var(--color-panchayat);
+  border: 1px solid var(--color-accent-border);
+}
+
+.portal-badge--journalist {
+  background-color: var(--color-journalist-soft);
+  color: var(--color-journalist);
+  border: 1px solid #bcd1e3;
+}
+
+.portal-card-body {
+  flex: 1;
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.portal-card-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.portal-card-title {
+  margin: 0;
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: var(--leading-tight);
+  color: var(--color-ink);
+}
+
+.portal-card-subtitle {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-ink-muted);
+}
+
+.portal-card-desc {
+  margin: 0;
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-ink-secondary);
+}
+
+.portal-highlights {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.portal-highlight-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-ink);
+  line-height: 1.45;
+}
+
+.portal-check-icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--color-primary);
+}
+
+.portal-card-footer {
+  padding: 0 var(--space-6) var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.portal-milestone-note {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-ink-muted);
+}
+
+.portal-card-btn {
+  width: 100%;
+  background-color: var(--color-surface-warm);
+  color: var(--color-ink);
+  border-color: var(--color-border-strong);
+}
+
+.portal-card-btn--citizen {
+  color: var(--color-citizen);
+  border-color: var(--color-citizen);
+}
+
+.portal-card-btn--citizen:hover {
+  background-color: var(--color-citizen-soft);
+}
+
+.portal-card-btn--panchayat {
+  color: var(--color-panchayat);
+  border-color: var(--color-panchayat);
+}
+
+.portal-card-btn--panchayat:hover {
+  background-color: var(--color-panchayat-soft);
+}
+
+.portal-card-btn--journalist {
+  color: var(--color-journalist);
+  border-color: var(--color-journalist);
+}
+
+.portal-card-btn--journalist:hover {
+  background-color: var(--color-journalist-soft);
+}
+
+/* Accessible Portal Preview Modal */
+.portal-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  background-color: rgba(29, 36, 31, 0.58);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+}
+
+.portal-modal {
+  width: 100%;
+  max-width: 38rem;
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  border-top: 6px solid var(--color-primary);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-lg);
+}
+
+.portal-modal--panchayat {
+  border-top-color: var(--color-panchayat);
+}
+
+.portal-modal--journalist {
+  border-top-color: var(--color-journalist);
+}
+
+.portal-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.portal-modal-title {
+  margin: var(--space-2) 0 0;
+  font-size: var(--text-2xl);
+  line-height: var(--leading-tight);
+  color: var(--color-ink);
+}
+
+.portal-modal-subtitle {
+  margin: 0.15rem 0 0;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-ink-muted);
+}
+
+.portal-modal-close {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: var(--touch-target-min);
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--color-border-strong);
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  cursor: pointer;
+}
+
+.portal-modal-close:hover {
+  background-color: var(--color-bg-alt);
+}
+
+.portal-modal-notice {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-accent-soft);
+  border: 1px solid var(--color-accent-border);
+  color: var(--color-accent-ink);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  margin-bottom: var(--space-5);
+}
+
+.portal-modal-list-title {
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-lg);
+  color: var(--color-ink);
+}
+
+.portal-modal-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.portal-modal-list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  color: var(--color-ink-secondary);
+  line-height: var(--leading-normal);
+}
+
+.portal-modal-privacy {
+  margin-top: var(--space-5);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-primary-soft);
+  border: 1px solid var(--color-primary-border);
+  color: var(--color-primary);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.portal-modal-privacy svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}

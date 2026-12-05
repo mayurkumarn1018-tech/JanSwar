@@ -1,0 +1,84 @@
+:root {
+  /* Palette — Forest Green, Warm Cream, Muted Saffron, Dark Charcoal */
+  --color-primary: #1b5e3a;
+  --color-primary-hover: #14472c;
+  --color-primary-active: #0f3822;
+  --color-primary-soft: #e7f2eb;
+  --color-primary-border: #b9d7c5;
+
+  --color-bg: #faf7f0;
+  --color-bg-alt: #f2ece0;
+  --color-surface: #ffffff;
+  --color-surface-warm: #fcfaf5;
+
+  --color-accent: #c86416;
+  --color-accent-soft: #fdf0e2;
+  --color-accent-border: #efc79f;
+  --color-accent-ink: #8f4108;
+
+  --color-ink: #1d241f;
+  --color-ink-secondary: #434e47;
+  --color-ink-muted: #5e6a62;
+  --color-ink-on-primary: #ffffff;
+
+  --color-border: #dcd5c7;
+  --color-border-strong: #bfb6a4;
+
+  /* Status & Portal Semantic Accents (high contrast) */
+  --color-citizen: #1b5e3a;
+  --color-citizen-soft: #e7f2eb;
+  --color-panchayat: #9a4b10;
+  --color-panchayat-soft: #fdf0e2;
+  --color-journalist: #244b6b;
+  --color-journalist-soft: #e9f1f7;
+
+  /* Typography */
+  --font-sans: 'Noto Sans Kannada', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Noto Sans Kannada', 'Plus Jakarta Sans', system-ui, sans-serif;
+
+  /* Type Scale — Generous sizes for elderly & rural readability */
+  --text-xs: 0.875rem;    /* 14px */
+  --text-sm: 0.95rem;     /* ~15.2px */
+  --text-base: 1.0625rem; /* 17px */
+  --text-lg: 1.1875rem;   /* 19px */
+  --text-xl: 1.375rem;    /* 22px */
+  --text-2xl: 1.75rem;    /* 28px */
+  --text-3xl: 2.25rem;    /* 36px */
+  --text-4xl: 2.75rem;    /* 44px */
+
+  /* Line Heights — Extra breathing room for Kannada script */
+  --leading-tight: 1.3;
+  --leading-snug: 1.45;
+  --leading-normal: 1.65;
+  --leading-relaxed: 1.75;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  /* Layout & Touch Targets */
+  --container-max: 74rem;
+  --touch-target-min: 48px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* Elevation — Soft, grounded shadows */
+  --shadow-sm: 0 2px 8px rgba(29, 36, 31, 0.06);
+  --shadow-md: 0 8px 24px rgba(29, 36, 31, 0.08);
+  --shadow-lg: 0 16px 36px rgba(27, 94, 58, 0.12);
+
+  /* Focus Ring */
+  --focus-ring: 3px solid #c86416;
+  --focus-offset: 3px;
+}
