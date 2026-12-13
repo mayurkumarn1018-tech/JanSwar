@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { DEMO_TRACKED_COMPLAINTS } from '../../data/demoComplaints';
 import { useAudioGuide } from '../../hooks/useAudioGuide';
 import { COMPLAINT_CATEGORIES } from '../../i18n/citizenTranslations';
@@ -86,6 +86,21 @@ export function TrackComplaintView({
     void runLookup(startId);
   }, [initialQueryId]);
 
+  const attachedPhotoUrls = useMemo(() => {
+    if (!record?.attachedPhotos || record.attachedPhotos.length === 0) return [];
+    return record.attachedPhotos.map((p) => ({
+      id: p.id,
+      url: URL.createObjectURL(p.blob),
+      name: p.fileName,
+    }));
+  }, [record]);
+
+  useEffect(() => {
+    return () => {
+      attachedPhotoUrls.forEach((p) => URL.revokeObjectURL(p.url));
+    };
+  }, [attachedPhotoUrls]);
+
   const localDemoRefs = queueItems.filter(
     (item) => item.queueState === 'local_demo_saved' && item.demoReferenceId
   );
@@ -95,6 +110,10 @@ export function TrackComplaintView({
     : null;
 
   const reachedIndex = record ? MAIN_PROGRESSION.indexOf(record.status) : -1;
+  const progressionPct =
+    reachedIndex >= 0
+      ? Math.round(((reachedIndex + 1) / MAIN_PROGRESSION.length) * 100)
+      : 0;
 
   return (
     <div className="wizard-shell">
@@ -172,7 +191,9 @@ export function TrackComplaintView({
               <button
                 key={demo.referenceId}
                 type="button"
-                className="sample-id-chip"
+                className={`sample-id-chip ${
+                  record?.referenceId === demo.referenceId ? 'is-active' : ''
+                }`}
                 onClick={() => {
                   setQueryId(demo.referenceId);
                   void runLookup(demo.referenceId);
@@ -194,7 +215,9 @@ export function TrackComplaintView({
                 <button
                   key={item.clientSubmissionId}
                   type="button"
-                  className="sample-id-chip"
+                  className={`sample-id-chip ${
+                    record?.referenceId === item.demoReferenceId ? 'is-active' : ''
+                  }`}
                   onClick={() => {
                     setQueryId(item.demoReferenceId!);
                     void runLookup(item.demoReferenceId!);
@@ -217,16 +240,7 @@ export function TrackComplaintView({
 
       {record && (
         <article className="track-result-card">
-          <div
-            style={{
-              display: 'flex',
-              flexWrap: 'wrap',
-              alignItems: 'center',
-              justifyContent: 'space-between',
-              gap: 'var(--space-3)',
-              marginBottom: 'var(--space-4)',
-            }}
-          >
+          <div className="track-result-header">
             <div>
               <span className="draft-pill" style={{ marginBottom: '0.4rem' }}>
                 {record.isLocalDeviceDemo ? track.localDeviceBadge : track.demoRecordBadge}
@@ -244,62 +258,109 @@ export function TrackComplaintView({
             {track.statusDescriptions[record.status]}
           </p>
 
-          {/* Main 4-step visual status progression */}
+          {/* Animated Visual 4-Stage Status Progression */}
           {record.status !== 'rejected' && record.status !== 'more_info_required' && (
-            <div className="status-progression-bar" aria-label={track.timelineTitle}>
-              {MAIN_PROGRESSION.map((stepStatus, idx) => (
+            <div className="track-progress-wrapper">
+              <div className="wizard-progress-track" aria-hidden="true">
                 <div
-                  key={stepStatus}
-                  className={`progression-step ${idx <= reachedIndex ? 'is-reached' : ''}`}
-                >
-                  {idx + 1}. {track.statusLabels[stepStatus]}
-                </div>
-              ))}
+                  className="wizard-progress-fill"
+                  style={{ width: `${progressionPct}%` }}
+                />
+              </div>
+              <div className="status-progression-bar" aria-label={track.timelineTitle}>
+                {MAIN_PROGRESSION.map((stepStatus, idx) => {
+                  const isReached = idx <= reachedIndex;
+                  const isCurrent = idx === reachedIndex;
+                  return (
+                    <div
+                      key={stepStatus}
+                      className={`progression-step ${isReached ? 'is-reached' : ''} ${
+                        isCurrent ? 'is-current' : ''
+                      }`}
+                    >
+                      <span className="progression-step-dot">
+                        {isReached ? <CheckCircleIcon width={16} height={16} /> : idx + 1}
+                      </span>
+                      <span>{track.statusLabels[stepStatus]}</span>
+                    </div>
+                  );
+                })}
+              </div>
             </div>
           )}
 
-          <div className="review-list">
-            <div className="review-row">
-              <span className="review-label">{track.categoryLabel}</span>
-              <span className="review-value">
-                {category
-                  ? language === 'kn'
-                    ? `${category.labelKn} (${category.labelEn})`
-                    : `${category.labelEn} (${category.labelKn})`
-                  : record.categoryId}
-              </span>
-            </div>
-
-            <div className="review-row">
-              <span className="review-label">{track.locationLabel}</span>
-              <span className="review-value">
-                {language === 'kn' ? record.locationLabelKn : record.locationLabelEn}
-              </span>
-              {record.landmark && (
-                <div>
-                  <span className="review-label">{track.landmarkLabel}: </span>
-                  <span className="review-value">{record.landmark}</span>
-                </div>
+          {/* Category + Complaint Photograph Showcase */}
+          <div className="track-visual-row">
+            <div className="track-photo-box">
+              {attachedPhotoUrls.length > 0 ? (
+                <img
+                  src={attachedPhotoUrls[0].url}
+                  alt={attachedPhotoUrls[0].name}
+                  className="track-photo-img"
+                />
+              ) : (
+                category && (
+                  <img
+                    src={category.imageSrc}
+                    alt={language === 'kn' ? category.imageAltKn : category.imageAltEn}
+                    className="track-photo-img"
+                  />
+                )
               )}
+              <span className="track-photo-caption">
+                {attachedPhotoUrls.length > 0
+                  ? language === 'kn'
+                    ? 'ನೀವು ಲಗತ್ತಿಸಿದ ಫೋಟೋ'
+                    : 'Your attached photo'
+                  : language === 'kn'
+                  ? 'ಪ್ರದರ್ಶನ ವಿಭಾಗದ ಪ್ರತಿನಿಧಿ ಚಿತ್ರ'
+                  : 'Representative category image (demo seed)'}
+              </span>
             </div>
 
-            <div className="review-row">
+            <div className="track-meta-box">
+              <div>
+                <span className="review-label">{track.categoryLabel}</span>
+                <div className="review-value">
+                  {category
+                    ? language === 'kn'
+                      ? `${category.labelKn} (${category.labelEn})`
+                      : `${category.labelEn} (${category.labelKn})`
+                    : record.categoryId}
+                </div>
+              </div>
+
+              <div>
+                <span className="review-label">{track.locationLabel}</span>
+                <div className="review-value">
+                  {language === 'kn' ? record.locationLabelKn : record.locationLabelEn}
+                </div>
+                {record.landmark && (
+                  <div style={{ marginTop: '0.25rem', fontSize: 'var(--text-sm)' }}>
+                    <strong>{track.landmarkLabel}: </strong>
+                    <span>{record.landmark}</span>
+                  </div>
+                )}
+              </div>
+
               <div className="form-grid">
                 <div>
                   <span className="review-label">{track.submittedAtLabel}: </span>
-                  <span className="review-value">
+                  <div style={{ fontSize: 'var(--text-sm)', fontWeight: 600 }}>
                     {formatReadableDate(record.submittedAt, language)}
-                  </span>
+                  </div>
                 </div>
                 <div>
                   <span className="review-label">{track.lastUpdatedLabel}: </span>
-                  <span className="review-value">
+                  <div style={{ fontSize: 'var(--text-sm)', fontWeight: 600 }}>
                     {formatReadableDate(record.lastUpdatedAt, language)}
-                  </span>
+                  </div>
                 </div>
               </div>
             </div>
+          </div>
 
+          <div className="review-list" style={{ marginTop: 'var(--space-4)' }}>
             <div className="review-row">
               <span className="review-label">{track.latestUpdateLabel}</span>
               <span className="review-value">
@@ -335,7 +396,9 @@ export function TrackComplaintView({
             {record.timeline.map((entry, idx) => (
               <li key={`${entry.status}-${idx}`} className="timeline-item">
                 <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '0.5rem', marginBottom: '0.25rem' }}>
-                  <strong>{track.statusLabels[entry.status]}</strong>
+                  <span className={`status-badge status-badge--${entry.status}`}>
+                    {track.statusLabels[entry.status]}
+                  </span>
                   <span style={{ fontSize: 'var(--text-sm)', color: 'var(--color-ink-muted)' }}>
                     {formatReadableDate(entry.timestamp, language)}
                   </span>

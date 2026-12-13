@@ -1,15 +1,20 @@
 import { useState } from 'react';
-import type { PortalContent, TranslationSchema } from '../i18n/types';
-import { CheckCircleIcon } from './Icons';
-import { PortalModal } from './PortalModal';
+import type { Language, PortalContent, PortalId, TranslationSchema } from '../i18n/types';
+import { ArrowRightIcon, CheckCircleIcon, HelpCircleIcon } from './Icons';
 import './PortalCardsSection.css';
+import { PortalModal } from './PortalModal';
 
 interface PortalCardsSectionProps {
+  language: Language;
   t: TranslationSchema;
-  onEnterCitizenPortal: () => void;
+  onEnterPortal: (portalId: PortalId) => void;
 }
 
-export function PortalCardsSection({ t, onEnterCitizenPortal }: PortalCardsSectionProps) {
+export function PortalCardsSection({
+  language,
+  t,
+  onEnterPortal,
+}: PortalCardsSectionProps) {
   const [selectedPortal, setSelectedPortal] = useState<PortalContent | null>(null);
   const { portalsSection } = t;
 
@@ -59,19 +64,32 @@ export function PortalCardsSection({ t, onEnterCitizenPortal }: PortalCardsSecti
               </div>
 
               <div className="portal-card-footer">
-                <span className="portal-milestone-note">{portal.milestoneNote}</span>
+                <div className="portal-status-row">
+                  <span
+                    className={`portal-mode-pill ${
+                      portal.id === 'citizen' ? 'is-local-app' : 'is-demo-mode'
+                    }`}
+                  >
+                    {portal.milestoneNote}
+                  </span>
+
+                  <button
+                    type="button"
+                    className="portal-info-link"
+                    onClick={() => setSelectedPortal(portal)}
+                  >
+                    <HelpCircleIcon width={16} height={16} />
+                    <span>{language === 'kn' ? 'ಯೋಜಿತ ವ್ಯಾಪ್ತಿ' : 'Scope & Plan'}</span>
+                  </button>
+                </div>
+
                 <button
                   type="button"
                   className={`btn portal-card-btn portal-card-btn--${portal.id}`}
-                  onClick={() => {
-                    if (portal.id === 'citizen') {
-                      onEnterCitizenPortal();
-                    } else {
-                      setSelectedPortal(portal);
-                    }
-                  }}
+                  onClick={() => onEnterPortal(portal.id)}
                 >
-                  {portal.ctaLabel}
+                  <span>{portal.ctaLabel}</span>
+                  <ArrowRightIcon width={18} height={18} />
                 </button>
               </div>
             </article>

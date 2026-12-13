@@ -1,0 +1,109 @@
+{
+  "title": "JanSwar Karnataka location data processing report",
+  "state": "Karnataka",
+  "stateCode": "29",
+  "sourceFiles": [
+    "37231365-78ba-44d5-ac22-3deec40b9197.csv",
+    "6be51a29-876a-403a-a6da-42fde795e751.csv",
+    "c967fe8f-69c4-42df-8afc-8a2c98057437_371a6fbf12af32a95402d74db89092e4.csv",
+    "1a6c26ed-d67c-40ea-aa20-d38d35f341a5_371a6fbf12af32a95402d74db89092e4.csv",
+    "karnataka_data(1).zip"
+  ],
+  "counts": {
+    "districts": 31,
+    "taluks": 240,
+    "villageCsvRows": 30814,
+    "uniqueVillageCodes": 30777,
+    "duplicateVillageRows": 37,
+    "duplicateVillageCodesWithConflictingNamesOrParentCodes": 37,
+    "localBodyMappingRows": 9619,
+    "villagePanchayatVillageMappingRows": 8658,
+    "uniqueVillagePanchayatsInMappings": 5954,
+    "uniqueVillagesMappedToVillagePanchayats": 8647,
+    "uniqueVillagesWithNoVillagePanchayatMapping": 22130
+  },
+  "notes": [
+    "Village records were deduplicated by villageCode, retaining the first source row. Conflicting duplicate codes are flagged separately.",
+    "Gram Panchayat mapping includes only Local Body Type = Village Panchayat and Entity Type = Village.",
+    "Blank Gram Panchayat fields mean no Village Panchayat mapping was found in the supplied Local Bodies CSV; do not infer a mapping.",
+    "Ward-level data was not present in the supplied source columns and is not generated.",
+    "Coordinates were not populated because the supplied CSV mapping files do not contain verified per-village coordinates. ZIP coordinate files were not merged into this first-pass export.",
+    "Source data should be revalidated against the latest official LGD release before production deployment."
+  ],
+  "conflictingDuplicateVillageCodes": [
+    "609355",
+    "609392",
+    "609393",
+    "609394",
+    "609396",
+    "609397",
+    "609398",
+    "609399",
+    "609401",
+    "609411",
+    "609412",
+    "609413",
+    "609414",
+    "609415",
+    "609416",
+    "609417",
+    "609420",
+    "609421",
+    "609422",
+    "609423",
+    "609434",
+    "609435",
+    "609436",
+    "609437",
+    "620930",
+    "620996",
+    "620999",
+    "621000",
+    "621047",
+    "939186",
+    "939187",
+    "939188",
+    "939189",
+    "939197",
+    "939207",
+    "939278",
+    "939279"
+  ],
+  "zipMetadata": {
+    "state": "Karnataka",
+    "state_code": 29,
+    "generated_at": "2026-09-25T12:01:04Z",
+    "source": "Local Government Directory (lgdirectory.gov.in), Ministry of Panchayati Raj, Govt. of India",
+    "source_mirror": "data.gov.in (Open Government Data platform, LGD API)",
+    "source_date": "25Sep2026",
+    "counts": {
+      "districts": 31,
+      "mandals": 240,
+      "villages": 30753,
+      "with_pincode": 30753,
+      "with_local_names": 12610,
+      "with_coords": 5109
+    },
+    "native_lang": "kn",
+    "dropped_villages_without_mandal": 0,
+    "verification": {
+      "ran": true,
+      "ok": true,
+      "checks": [
+        {
+          "check": "district count",
+          "live": 31,
+          "dump": 31,
+          "pass": true
+        },
+        {
+          "check": "mandals in Bagalkote",
+          "live": 10,
+          "dump": 10,
+          "pass": true
+        }
+      ],
+      "error": null
+    }
+  }
+}

@@ -179,6 +179,7 @@ export interface TrackedComplaintRecord {
   panchayatActionEn?: string;
   statusReasonKn?: string;
   statusReasonEn?: string;
+  attachedPhotos?: PhotoAttachment[];
   timeline: ComplaintTimelineEntry[];
 }
 

@@ -1,0 +1,206 @@
+.slideshow-section {
+  background-color: var(--color-bg-alt);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.slideshow-header-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+@media (min-width: 900px) {
+  .slideshow-header-row {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+.slideshow-top-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  flex-shrink: 0;
+}
+
+.slide-counter-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.4rem 0.95rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-surface);
+  border: 1.5px solid var(--color-border-strong);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-primary-deep);
+}
+
+.slideshow-stage-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-3);
+  box-shadow: var(--shadow-lg);
+}
+
+@media (min-width: 768px) {
+  .slideshow-stage-card {
+    padding: var(--space-4);
+  }
+}
+
+.slideshow-viewport {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  max-height: 540px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background-color: #16241b;
+}
+
+@media (min-width: 768px) {
+  .slideshow-viewport {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+.slide-frame {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 600ms ease, visibility 600ms ease;
+}
+
+.slide-frame.is-active {
+  opacity: 1;
+  visibility: visible;
+  z-index: 2;
+}
+
+.slide-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.03);
+  transition: transform 5500ms ease-out;
+}
+
+.slide-frame.is-active .slide-image {
+  transform: scale(1);
+}
+
+.slide-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(18, 36, 25, 0.08) 0%,
+    rgba(18, 36, 25, 0.25) 45%,
+    rgba(14, 28, 20, 0.9) 100%
+  );
+}
+
+.slide-caption-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  padding: var(--space-5);
+  color: #ffffff;
+}
+
+@media (min-width: 768px) {
+  .slide-caption-overlay {
+    padding: var(--space-8);
+  }
+}
+
+.slide-tag-badge {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-accent);
+  color: #ffffff;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  margin-bottom: var(--space-2);
+}
+
+.slide-caption-title {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.15rem, 2.5vw, 1.75rem);
+  font-weight: 700;
+  line-height: var(--leading-tight);
+  color: #ffffff;
+}
+
+.slide-caption-sub {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: rgba(250, 247, 240, 0.92);
+  max-width: 48rem;
+}
+
+@media (max-width: 560px) {
+  .slide-caption-sub {
+    display: none;
+  }
+}
+
+.slideshow-controls-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-top: var(--space-4);
+}
+
+.slideshow-nav-btn {
+  min-width: 130px;
+}
+
+.slide-indicators {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.slide-dot-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--color-border-strong);
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease, transform 150ms ease;
+}
+
+.slide-dot-btn:hover {
+  background-color: var(--color-primary-soft);
+  border-color: var(--color-primary);
+}
+
+.slide-dot-btn.is-active {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+  transform: translateY(-1px);
+}

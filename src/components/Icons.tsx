@@ -289,3 +289,20 @@ export function WifiOffIcon(props: IconProps) {
     </svg>
   );
 }
+
+export function PlayIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
+      <polygon points="6 4 20 12 6 20 6 4" />
+    </svg>
+  );
+}
+
+export function PauseIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
+      <rect x="6" y="4" width="4.5" height="16" rx="1.2" />
+      <rect x="13.5" y="4" width="4.5" height="16" rx="1.2" />
+    </svg>
+  );
+}

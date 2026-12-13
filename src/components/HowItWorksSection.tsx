@@ -1,10 +1,13 @@
+import { useScrollReveal } from '../hooks/useScrollReveal';
 import type { HowItWorksStep, RuralPrinciple, TranslationSchema } from '../i18n/types';
 import {
   AccountabilityIcon,
   LanguageIcon,
+  MapPinIcon,
   OfflineIcon,
   ReportIcon,
   ResolveIcon,
+  SearchIcon,
   ShieldIcon,
   VoiceIcon,
 } from './Icons';
@@ -35,14 +38,25 @@ function PrincipleIcon({ name }: { name: RuralPrinciple['iconName'] }) {
       return <OfflineIcon width={22} height={22} />;
     case 'shield':
       return <ShieldIcon width={22} height={22} />;
+    case 'location':
+      return <MapPinIcon width={22} height={22} />;
+    case 'track':
+      return <SearchIcon width={22} height={22} />;
   }
 }
 
 export function HowItWorksSection({ t }: HowItWorksSectionProps) {
   const { howItWorksSection } = t;
+  const reveal = useScrollReveal<HTMLElement>();
 
   return (
-    <section id="how-it-works" className="section how-section">
+    <section
+      ref={reveal.ref}
+      id="how-it-works"
+      className={`section how-section reveal-section ${
+        reveal.isVisible ? 'is-revealed' : ''
+      }`}
+    >
       <div className="container">
         <header className="section-header">
           <span className="section-eyebrow">{howItWorksSection.eyebrow}</span>
@@ -66,6 +80,9 @@ export function HowItWorksSection({ t }: HowItWorksSectionProps) {
         </ol>
 
         <div className="principles-block">
+          <span className="section-eyebrow" style={{ marginBottom: '0.6rem' }}>
+            {howItWorksSection.whyEyebrow}
+          </span>
           <h3 className="principles-heading">{howItWorksSection.principlesTitle}</h3>
           <div className="principles-grid">
             {howItWorksSection.principles.map((principle) => (

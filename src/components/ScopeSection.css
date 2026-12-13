@@ -2,6 +2,65 @@
   background-color: var(--color-bg);
 }
 
+.impact-panel {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 5px solid var(--color-primary);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.impact-header {
+  margin-bottom: var(--space-5);
+}
+
+.impact-stats-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .impact-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .impact-stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.impact-stat-card {
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.impact-stat-value {
+  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+  font-weight: 700;
+  color: var(--color-primary-deep);
+  line-height: 1.2;
+}
+
+.impact-stat-label {
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.impact-stat-note {
+  font-size: var(--text-xs);
+  color: var(--color-ink-secondary);
+}
+
 .hierarchy-grid {
   margin: 0;
   padding: 0;

@@ -1,5 +1,5 @@
 import { useEffect, useMemo } from 'react';
-import { formatLocationHierarchy } from '../../../data/karnatakaDemoLocations';
+import { formatLgdLocationHierarchy } from '../../../services/karnatakaLocationService';
 import { COMPLAINT_CATEGORIES } from '../../../i18n/citizenTranslations';
 import type { CitizenPortalTranslation } from '../../../i18n/citizenTypes';
 import type { Language } from '../../../i18n/types';
@@ -33,7 +33,12 @@ export function StepReview({
     : t.stepE.notProvided;
 
   const photoUrls = useMemo(
-    () => draft.photos.map((photo) => ({ id: photo.id, url: URL.createObjectURL(photo.blob), name: photo.fileName })),
+    () =>
+      draft.photos.map((photo) => ({
+        id: photo.id,
+        url: URL.createObjectURL(photo.blob),
+        name: photo.fileName,
+      })),
     [draft.photos]
   );
 
@@ -49,7 +54,7 @@ export function StepReview({
     };
   }, [photoUrls, voiceUrl]);
 
-  const locationText = formatLocationHierarchy(draft.location, language);
+  const locationText = formatLgdLocationHierarchy(draft.location, language);
 
   return (
     <div>
@@ -71,6 +76,7 @@ export function StepReview({
       </div>
 
       <div className="review-list">
+        {/* 1. Category (step 0) */}
         <div className="review-row">
           <div className="review-row-header">
             <span className="review-label">{t.stepE.categoryLabel}</span>
@@ -79,9 +85,19 @@ export function StepReview({
               <span>{t.stepE.editButton}</span>
             </button>
           </div>
-          <div className="review-value">{categoryLabel}</div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-3)' }}>
+            {category && (
+              <img
+                src={category.imageSrc}
+                alt={language === 'kn' ? category.imageAltKn : category.imageAltEn}
+                className="review-category-thumb"
+              />
+            )}
+            <div className="review-value">{categoryLabel}</div>
+          </div>
         </div>
 
+        {/* 2. Photos (step 1) */}
         <div className="review-row">
           <div className="review-row-header">
             <span className="review-label">
@@ -99,27 +115,11 @@ export function StepReview({
           </div>
         </div>
 
-        <div className="review-row">
-          <div className="review-row-header">
-            <span className="review-label">{t.stepE.locationLabel}</span>
-            <button type="button" className="btn btn-secondary" onClick={() => onEditStep(2)}>
-              <EditIcon width={17} height={17} />
-              <span>{t.stepE.editButton}</span>
-            </button>
-          </div>
-          <div className="review-value">{locationText}</div>
-          <div>
-            <span className="review-label">{t.stepE.landmarkLabel}: </span>
-            <span className="review-value">
-              {draft.location.landmark.trim() ? draft.location.landmark : t.stepE.notProvided}
-            </span>
-          </div>
-        </div>
-
+        {/* 3. Description & Voice Note (step 2) */}
         <div className="review-row">
           <div className="review-row-header">
             <span className="review-label">{t.stepE.descriptionLabel}</span>
-            <button type="button" className="btn btn-secondary" onClick={() => onEditStep(3)}>
+            <button type="button" className="btn btn-secondary" onClick={() => onEditStep(2)}>
               <EditIcon width={17} height={17} />
               <span>{t.stepE.editButton}</span>
             </button>
@@ -135,6 +135,24 @@ export function StepReview({
             ) : (
               <span className="review-value">{t.stepE.notProvided}</span>
             )}
+          </div>
+        </div>
+
+        {/* 4. Location (step 3) */}
+        <div className="review-row">
+          <div className="review-row-header">
+            <span className="review-label">{t.stepE.locationLabel}</span>
+            <button type="button" className="btn btn-secondary" onClick={() => onEditStep(3)}>
+              <EditIcon width={17} height={17} />
+              <span>{t.stepE.editButton}</span>
+            </button>
+          </div>
+          <div className="review-value">{locationText}</div>
+          <div>
+            <span className="review-label">{t.stepE.landmarkLabel}: </span>
+            <span className="review-value">
+              {draft.location.landmark.trim() ? draft.location.landmark : t.stepE.notProvided}
+            </span>
           </div>
         </div>
       </div>

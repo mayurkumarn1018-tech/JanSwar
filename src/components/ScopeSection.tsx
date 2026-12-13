@@ -1,3 +1,4 @@
+import { useScrollReveal } from '../hooks/useScrollReveal';
 import type { TranslationSchema } from '../i18n/types';
 import { MapPinIcon } from './Icons';
 import './ScopeSection.css';
@@ -8,11 +9,37 @@ interface ScopeSectionProps {
 
 export function ScopeSection({ t }: ScopeSectionProps) {
   const { scopeSection } = t;
+  const reveal = useScrollReveal<HTMLElement>();
 
   return (
-    <section id="scope" className="section scope-section">
+    <section
+      ref={reveal.ref}
+      id="scope"
+      className={`section scope-section reveal-section ${
+        reveal.isVisible ? 'is-revealed' : ''
+      }`}
+    >
       <div className="container">
-        <header className="section-header">
+        <div className="impact-panel">
+          <div className="impact-header">
+            <span className="draft-pill">{scopeSection.impactBadge}</span>
+            <h2 className="section-title" style={{ marginTop: '0.6rem', marginBottom: 0 }}>
+              {scopeSection.impactTitle}
+            </h2>
+          </div>
+
+          <div className="impact-stats-grid">
+            {scopeSection.impactStats.map((stat) => (
+              <div key={stat.label} className="impact-stat-card">
+                <strong className="impact-stat-value">{stat.value}</strong>
+                <span className="impact-stat-label">{stat.label}</span>
+                <span className="impact-stat-note">{stat.note}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <header className="section-header" style={{ marginTop: 'var(--space-12)' }}>
           <span className="section-eyebrow">
             <MapPinIcon width={16} height={16} />
             <span>{scopeSection.eyebrow}</span>

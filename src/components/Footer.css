@@ -1,5 +1,5 @@
 .site-footer {
-  background-color: #163826;
+  background-color: var(--color-primary-deep);
   color: #f4f1e8;
   padding-block: var(--space-12);
   border-top: 4px solid var(--color-accent);
@@ -132,4 +132,28 @@
   margin: 0;
   font-size: var(--text-xs);
   color: #c2d8ca;
+}
+
+.footer-nav-wrap {
+  margin-top: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.footer-quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.footer-quick-link {
+  color: #f8cca0;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.footer-quick-link:hover {
+  color: #ffffff;
 }

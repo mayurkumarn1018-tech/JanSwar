@@ -3,16 +3,24 @@ import { CitizenPortal } from './components/citizen/CitizenPortal';
 import { Footer } from './components/Footer';
 import { HeroSection } from './components/HeroSection';
 import { HowItWorksSection } from './components/HowItWorksSection';
-import { Navbar, type CitizenView } from './components/Navbar';
+import { JournalistPortal } from './components/journalist/JournalistPortal';
+import { Navbar, type ActivePortal, type CitizenView } from './components/Navbar';
+import { PanchayatPortal } from './components/panchayat/PanchayatPortal';
 import { PortalCardsSection } from './components/PortalCardsSection';
 import { ScopeSection } from './components/ScopeSection';
+import { VillageSlideshowSection } from './components/VillageSlideshowSection';
 import { useLanguage } from './hooks/useLanguage';
 import { useOnlineStatus } from './hooks/useOnlineStatus';
 import { citizenTranslations } from './i18n/citizenTranslations';
+import {
+  journalistTranslations,
+  panchayatTranslations,
+} from './i18n/portalDemoTranslations';
 import { translations } from './i18n/translations';
+import type { PortalId } from './i18n/types';
 
 interface RouteState {
-  portal: 'landing' | 'citizen';
+  portal: ActivePortal;
   citizenView: CitizenView;
 }
 
@@ -33,6 +41,12 @@ function parseHashRoute(): RouteState {
   if (hash === 'citizen/help') {
     return { portal: 'citizen', citizenView: 'help' };
   }
+  if (hash === 'panchayat' || hash.startsWith('panchayat/')) {
+    return { portal: 'panchayat', citizenView: 'home' };
+  }
+  if (hash === 'journalist' || hash.startsWith('journalist/')) {
+    return { portal: 'journalist', citizenView: 'home' };
+  }
   return { portal: 'landing', citizenView: 'home' };
 }
 
@@ -43,6 +57,8 @@ export function App() {
 
   const t = translations[language];
   const citizenT = citizenTranslations[language];
+  const panchayatT = panchayatTranslations[language];
+  const journalistT = journalistTranslations[language];
 
   useEffect(() => {
     const handleHashChange = () => {
@@ -65,6 +81,19 @@ export function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
+  const navigateToPortal = useCallback(
+    (portalId: PortalId) => {
+      if (portalId === 'citizen') {
+        navigateToCitizenView('home');
+        return;
+      }
+      window.location.hash = `#/${portalId}`;
+      setRoute({ portal: portalId, citizenView: 'home' });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    },
+    [navigateToCitizenView]
+  );
+
   return (
     <>
       <a href="#main-content" className="skip-link">
@@ -76,15 +105,16 @@ export function App() {
         onLanguageChange={setLanguage}
         t={t}
         citizenT={citizenT}
-        inCitizenPortal={route.portal === 'citizen'}
+        activePortal={route.portal}
         activeCitizenView={route.citizenView}
         isOnline={isOnline}
-        onExitCitizenPortal={navigateToLanding}
+        onExitPortal={navigateToLanding}
         onNavigateCitizenView={navigateToCitizenView}
+        onOpenPortal={(p) => navigateToPortal(p)}
       />
 
       <main id="main-content">
-        {route.portal === 'citizen' ? (
+        {route.portal === 'citizen' && (
           <CitizenPortal
             language={language}
             t={citizenT}
@@ -92,12 +122,38 @@ export function App() {
             isOnline={isOnline}
             onNavigateView={navigateToCitizenView}
           />
-        ) : (
+        )}
+
+        {route.portal === 'panchayat' && (
+          <PanchayatPortal
+            language={language}
+            t={panchayatT}
+            onExitPortal={navigateToLanding}
+          />
+        )}
+
+        {route.portal === 'journalist' && (
+          <JournalistPortal
+            language={language}
+            t={journalistT}
+            panchayatT={panchayatT}
+            onExitPortal={navigateToLanding}
+          />
+        )}
+
+        {route.portal === 'landing' && (
           <>
-            <HeroSection language={language} t={t} />
-            <PortalCardsSection
+            <HeroSection
+              language={language}
               t={t}
-              onEnterCitizenPortal={() => navigateToCitizenView('home')}
+              onReportProblem={() => navigateToCitizenView('report')}
+              onTrackComplaint={() => navigateToCitizenView('track')}
+            />
+            <VillageSlideshowSection t={t} />
+            <PortalCardsSection
+              language={language}
+              t={t}
+              onEnterPortal={navigateToPortal}
             />
             <HowItWorksSection t={t} />
             <ScopeSection t={t} />

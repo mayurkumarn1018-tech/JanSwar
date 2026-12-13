@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import type { CitizenPortalTranslation } from '../../i18n/citizenTypes';
 import type { Language } from '../../i18n/types';
 import { listLocalQueueItems, syncOfflineQueue } from '../../services/complaintService';
+import { ensureLgdLocationsLoaded } from '../../services/karnatakaLocationService';
 import {
   clearActiveDraft,
   createEmptyDraft,
@@ -46,6 +47,11 @@ export function CitizenPortal({
   const [queueItems, setQueueItems] = useState<LocalQueueItem[]>([]);
   const [trackQueryId, setTrackQueryId] = useState<string>('');
   const [syncNotice, setSyncNotice] = useState<string | null>(null);
+  const [, setLgdReady] = useState(false);
+
+  useEffect(() => {
+    void ensureLgdLocationsLoaded().then(() => setLgdReady(true));
+  }, []);
 
   const refreshLocalState = useCallback(async () => {
     const [loadedDraft, items] = await Promise.all([

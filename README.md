@@ -44,7 +44,7 @@ JanSwar connects three important groups:
 - Citizen, Panchayat and Journalist portal entry points.
 - Audio guidance and accessibility foundations.
 
-**Milestone 2 — Citizen Portal: Completed**
+**Milestone 2 — Citizen Portal: Completed (Local IndexedDB)**
 
 - Report a Problem.
 - Track My Complaint.
@@ -56,9 +56,14 @@ JanSwar connects three important groups:
 - IndexedDB-based offline draft and queue persistence.
 - Local demonstration submission and tracking states.
 
-**Upcoming:** Panchayat Portal, Journalist Portal, authentication, backend APIs and cross-device synchronization.
+**Panchayat & Journalist Portal Demonstrations: Interactive Prototype**
 
-*Note: Current complaint submission and tracking are demonstration functionality, not yet connected to an official Gram Panchayat backend.*
+- **Panchayat Portal (`#/panchayat`):** Administrative dashboard, complaint statistics, search and filters, read-only citizen evidence view, demo official assignment, status/resolution recording with separate completion photos, and append-only audit trail.
+- **Journalist Portal (`#/journalist`):** Public-interest overview, category and Karnataka Gram Panchayat analytics, unresolved duration indicators, official response tracking, and explicit citizen-consent evidence safeguards.
+
+**Upcoming:** Live backend APIs, verified authentication, LGD Karnataka directory integration, and cross-device synchronization.
+
+*Note: Current complaint submission, Panchayat management, and Journalist analytics operate on shared local IndexedDB storage + clearly labeled demonstration data, not yet connected to a live government backend.*
 
 ## Design & Engineering Choices
 

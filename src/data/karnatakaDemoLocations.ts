@@ -352,3 +352,19 @@ export function formatLocationHierarchy(
 
   return parts.join(' → ');
 }
+
+export function getLocationParts(location: ComplaintLocation) {
+  const district = KARNATAKA_DEMO_DISTRICTS.find((d) => d.id === location.districtId);
+  const taluk = district?.taluks.find((t) => t.id === location.talukId);
+  const gp = taluk?.gramPanchayats.find((g) => g.id === location.gramPanchayatId);
+  const village = gp?.villages.find((v) => v.id === location.villageId);
+
+  return {
+    districtNameKn: district?.nameKn ?? 'ಕರ್ನಾಟಕ',
+    districtNameEn: district?.nameEn ?? 'Karnataka',
+    gramPanchayatNameKn: gp?.nameKn ?? 'ಗ್ರಾಮ ಪಂಚಾಯಿತಿ',
+    gramPanchayatNameEn: gp?.nameEn ?? 'Gram Panchayat',
+    villageNameKn: village?.nameKn ?? 'ಗ್ರಾಮ',
+    villageNameEn: village?.nameEn ?? 'Village',
+  };
+}

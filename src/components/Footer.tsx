@@ -29,6 +29,21 @@ export function Footer({ language, onLanguageChange, t }: FooterProps) {
 
           <p className="footer-summary">{footer.summary}</p>
           <span className="footer-milestone-pill">{footer.milestoneTag}</span>
+
+          <div className="footer-nav-wrap">
+            <span className="footer-meta-label">{footer.quickLinksTitle}: </span>
+            <div className="footer-quick-links">
+              <a href="#/citizen" className="footer-quick-link">
+                {language === 'kn' ? 'ನಾಗರಿಕ ಪೋರ್ಟಲ್' : 'Citizen Portal'}
+              </a>
+              <a href="#/panchayat" className="footer-quick-link">
+                {language === 'kn' ? 'ಪಂಚಾಯಿತಿ ಪ್ರದರ್ಶನ' : 'Panchayat Demo'}
+              </a>
+              <a href="#/journalist" className="footer-quick-link">
+                {language === 'kn' ? 'ಪತ್ರಕರ್ತರ ಪ್ರದರ್ಶನ' : 'Journalist Demo'}
+              </a>
+            </div>
+          </div>
         </div>
 
         <div className="footer-info-col">

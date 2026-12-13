@@ -1,21 +1,57 @@
 import { useAudioGuide } from '../hooks/useAudioGuide';
 import type { Language, TranslationSchema } from '../i18n/types';
-import { ArrowDownIcon, MapPinIcon, StopIcon, VolumeIcon } from './Icons';
+import {
+  CameraIcon,
+  LanguageIcon,
+  MapPinIcon,
+  OfflineIcon,
+  SearchIcon,
+  ShieldIcon,
+  StopIcon,
+  VoiceIcon,
+  VolumeIcon,
+} from './Icons';
 import './HeroSection.css';
 
 interface HeroSectionProps {
   language: Language;
   t: TranslationSchema;
+  onReportProblem: () => void;
+  onTrackComplaint: () => void;
 }
 
-export function HeroSection({ language, t }: HeroSectionProps) {
+export function HeroSection({
+  language,
+  t,
+  onReportProblem,
+  onTrackComplaint,
+}: HeroSectionProps) {
   const { isSpeaking, statusMessage, speak } = useAudioGuide(language);
+
+  const pillars = [
+    {
+      icon: <LanguageIcon width={18} height={18} />,
+      label: language === 'kn' ? 'ಕನ್ನಡ ಪ್ರಥಮ ವೇದಿಕೆ' : 'Kannada-First Design',
+    },
+    {
+      icon: <OfflineIcon width={18} height={18} />,
+      label: language === 'kn' ? 'ಆಫ್‌ಲೈನ್‌ನಲ್ಲೂ ಉಳಿಕೆ' : 'Offline-First Drafts',
+    },
+    {
+      icon: <VoiceIcon width={18} height={18} />,
+      label: language === 'kn' ? 'ಧ್ವನಿ ಮತ್ತು ಫೋಟೋ ಸಾಕ್ಷ್ಯ' : 'Voice & Photo Evidence',
+    },
+    {
+      icon: <ShieldIcon width={18} height={18} />,
+      label: language === 'kn' ? 'ಒಪ್ಪಿಗೆ ಆಧಾರಿತ ಗೌಪ್ಯತೆ' : 'Consent-Based Privacy',
+    },
+  ];
 
   return (
     <section id="top" className="hero-section">
       <div className="container">
         <div className="hero-grid">
-          <div className="hero-content">
+          <div className="hero-content hero-animate-in">
             <div className="hero-eyebrow">
               <MapPinIcon width={18} height={18} />
               <span>{t.hero.eyebrow}</span>
@@ -25,14 +61,23 @@ export function HeroSection({ language, t }: HeroSectionProps) {
             <p className="hero-subheadline">{t.hero.subheadline}</p>
 
             <div className="hero-cta-group">
-              <a href="#portals" className="btn btn-primary hero-primary-btn">
-                <span>{t.hero.primaryCta}</span>
-                <ArrowDownIcon width={20} height={20} />
-              </a>
+              <button
+                type="button"
+                className="btn btn-primary hero-primary-btn"
+                onClick={onReportProblem}
+              >
+                <CameraIcon width={20} height={20} />
+                <span>{t.hero.reportCta}</span>
+              </button>
 
-              <a href="#how-it-works" className="btn btn-secondary">
-                <span>{t.hero.secondaryCta}</span>
-              </a>
+              <button
+                type="button"
+                className="btn btn-secondary hero-secondary-btn"
+                onClick={onTrackComplaint}
+              >
+                <SearchIcon width={19} height={19} />
+                <span>{t.hero.trackCta}</span>
+              </button>
 
               <button
                 type="button"
@@ -56,15 +101,25 @@ export function HeroSection({ language, t }: HeroSectionProps) {
                 {statusMessage}
               </p>
             )}
+
+            <div className="hero-pillars-grid" aria-label="Core platform capabilities">
+              {pillars.map((pillar) => (
+                <div key={pillar.label} className="hero-pillar-chip">
+                  <span className="hero-pillar-icon">{pillar.icon}</span>
+                  <span>{pillar.label}</span>
+                </div>
+              ))}
+            </div>
           </div>
 
-          <figure className="hero-media-card">
+          <figure className="hero-media-card hero-animate-media">
             <div className="hero-image-frame">
               <img
                 src="/images/hero-karnataka-village.jpg"
                 alt={t.hero.imageAlt}
                 className="hero-image"
                 loading="eager"
+                decoding="async"
               />
             </div>
             <figcaption className="hero-image-caption">

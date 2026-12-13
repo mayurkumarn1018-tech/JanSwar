@@ -1,10 +1,21 @@
-import { formatLocationHierarchy } from '../../data/karnatakaDemoLocations';
+import { formatLgdLocationHierarchy } from '../../services/karnatakaLocationService';
 import { useAudioGuide } from '../../hooks/useAudioGuide';
 import { COMPLAINT_CATEGORIES } from '../../i18n/citizenTranslations';
 import type { CitizenPortalTranslation } from '../../i18n/citizenTypes';
 import type { Language } from '../../i18n/types';
 import type { ComplaintDraft, LocalQueueItem } from '../../types/complaint';
-import { CheckCircleIcon, ClockIcon, SearchIcon, StopIcon, VolumeIcon } from '../Icons';
+import {
+  ArrowRightIcon,
+  CameraIcon,
+  CheckCircleIcon,
+  ClockIcon,
+  HelpCircleIcon,
+  SearchIcon,
+  StopIcon,
+  VolumeIcon,
+  WifiOffIcon,
+  WifiOnIcon,
+} from '../Icons';
 import type { CitizenView } from '../Navbar';
 
 interface CitizenHomeProps {
@@ -20,6 +31,17 @@ interface CitizenHomeProps {
   onResumeDraft: () => void;
   onDiscardDraft: () => void;
   onTrackReference: (referenceId: string) => void;
+}
+
+function ActionIcon({ id }: { id: 'report' | 'track' | 'help' }) {
+  switch (id) {
+    case 'report':
+      return <CameraIcon width={20} height={20} />;
+    case 'track':
+      return <SearchIcon width={20} height={20} />;
+    case 'help':
+      return <HelpCircleIcon width={20} height={20} />;
+  }
 }
 
 export function CitizenHome({
@@ -39,26 +61,56 @@ export function CitizenHome({
   const audio = useAudioGuide(language);
   const { home } = t;
 
-  const hasOfflinePending = queueItems.some((item) => item.queueState === 'queued_offline');
+  const pendingOfflineCount = queueItems.filter(
+    (item) => item.queueState === 'queued_offline'
+  ).length;
+  const hasOfflinePending = pendingOfflineCount > 0;
 
   return (
-    <div>
-      <div className="citizen-header-bar">
-        <div>
+    <div className="citizen-home-shell">
+      <div className="citizen-welcome-hero">
+        <div className="citizen-welcome-main">
           <span className="section-eyebrow">{home.eyebrow}</span>
           <h1 className="citizen-header-title">{home.title}</h1>
           <p className="citizen-header-subtitle">{home.subtitle}</p>
+
+          <div className="citizen-status-strip">
+            <span className={`connectivity-pill ${isOnline ? 'is-online' : 'is-offline'}`}>
+              {isOnline ? <WifiOnIcon width={16} height={16} /> : <WifiOffIcon width={16} height={16} />}
+              <span>
+                {isOnline
+                  ? language === 'kn'
+                    ? 'ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ ಸಿದ್ಧವಾಗಿದೆ'
+                    : 'Connected — Ready to save locally'
+                  : language === 'kn'
+                  ? 'ಆಫ್‌ಲೈನ್ ಮೋಡ್: ದೂರು ಸಾಧನದಲ್ಲಿ ಉಳಿಯುತ್ತದೆ'
+                  : 'Offline Mode — Reports save safely on device'}
+              </span>
+            </span>
+
+            {hasOfflinePending && (
+              <span className="draft-pill">
+                <ClockIcon width={15} height={15} />
+                <span>
+                  {pendingOfflineCount}{' '}
+                  {language === 'kn' ? 'ಕ್ಯೂನಲ್ಲಿವೆ' : 'pending sync'}
+                </span>
+              </span>
+            )}
+          </div>
         </div>
 
-        <button
-          type="button"
-          className="btn btn-audio"
-          aria-pressed={audio.isSpeaking}
-          onClick={() => audio.speak(home.audioScript, home.audioUnsupportedNote)}
-        >
-          {audio.isSpeaking ? <StopIcon width={18} height={18} /> : <VolumeIcon width={20} height={20} />}
-          <span>{audio.isSpeaking ? home.audioStopLabel : home.audioLabel}</span>
-        </button>
+        <div className="citizen-welcome-audio">
+          <button
+            type="button"
+            className="btn btn-audio citizen-audio-hero-btn"
+            aria-pressed={audio.isSpeaking}
+            onClick={() => audio.speak(home.audioScript, home.audioUnsupportedNote)}
+          >
+            {audio.isSpeaking ? <StopIcon width={18} height={18} /> : <VolumeIcon width={22} height={22} />}
+            <span>{audio.isSpeaking ? home.audioStopLabel : home.audioLabel}</span>
+          </button>
+        </div>
       </div>
 
       {audio.statusMessage && (
@@ -68,7 +120,7 @@ export function CitizenHome({
       )}
 
       {syncNotice && (
-        <div className="step-info-banner" role="status" style={{ backgroundColor: 'var(--color-primary-soft)', borderColor: 'var(--color-primary-border)', color: 'var(--color-primary)' }}>
+        <div className="step-info-banner" role="status" style={{ backgroundColor: 'var(--color-primary-soft)', borderColor: 'var(--color-primary-border)', color: 'var(--color-primary-deep)' }}>
           <CheckCircleIcon width={20} height={20} />
           <span>{syncNotice}</span>
         </div>
@@ -82,7 +134,8 @@ export function CitizenHome({
           </div>
           <div className="draft-resume-actions">
             <button type="button" className="btn btn-primary" onClick={onResumeDraft}>
-              {home.resumeDraftButton}
+              <span>{home.resumeDraftButton}</span>
+              <ArrowRightIcon width={18} height={18} />
             </button>
             <button type="button" className="btn btn-secondary" onClick={onDiscardDraft}>
               {home.discardDraftButton}
@@ -91,15 +144,20 @@ export function CitizenHome({
         </div>
       )}
 
-      {/* Three Fixed Prominent Action Cards */}
+      {/* Three Fixed Photographic Action Cards */}
       <div className="citizen-actions-grid">
-        {home.actions.map((action) => (
+        {home.actions.map((action, idx) => (
           <article
             key={action.id}
             className={`citizen-action-card citizen-action-card--${action.id}`}
           >
             <div className="citizen-action-media">
               <img src={action.imageSrc} alt={action.imageAlt} loading="eager" />
+              <div className="citizen-action-scrim" aria-hidden="true" />
+              <span className="citizen-action-badge">
+                <ActionIcon id={action.id} />
+                <span>{idx + 1}</span>
+              </span>
             </div>
 
             <div className="citizen-action-body">
@@ -115,10 +173,12 @@ export function CitizenHome({
             <div className="citizen-action-footer">
               <button
                 type="button"
-                className="btn btn-primary citizen-action-btn"
+                className={`btn citizen-action-btn citizen-action-btn--${action.id}`}
                 onClick={() => onNavigate(action.id)}
               >
-                {action.buttonLabel}
+                <ActionIcon id={action.id} />
+                <span>{action.buttonLabel}</span>
+                <ArrowRightIcon width={18} height={18} />
               </button>
             </div>
           </article>
@@ -146,10 +206,10 @@ export function CitizenHome({
               const cat = COMPLAINT_CATEGORIES.find((c) => c.id === item.draft.categoryId);
               const catName = cat
                 ? language === 'kn'
-                  ? cat.labelKn
-                  : cat.labelEn
+                  ? `${cat.labelKn} (${cat.labelEn})`
+                  : `${cat.labelEn} (${cat.labelKn})`
                 : '';
-              const locText = formatLocationHierarchy(item.draft.location, language);
+              const locText = formatLgdLocationHierarchy(item.draft.location, language);
 
               return (
                 <li key={item.clientSubmissionId} className="device-queue-item">

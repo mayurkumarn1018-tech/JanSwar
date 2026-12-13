@@ -11,18 +11,20 @@ import {
 } from './Icons';
 import './Navbar.css';
 
+export type ActivePortal = 'landing' | 'citizen' | 'panchayat' | 'journalist';
 export type CitizenView = 'home' | 'report' | 'track' | 'help';
 
 interface NavbarProps {
   language: Language;
   onLanguageChange: (lang: Language) => void;
   t: TranslationSchema;
-  citizenT?: CitizenPortalTranslation;
-  inCitizenPortal?: boolean;
+  citizenT: CitizenPortalTranslation;
+  activePortal: ActivePortal;
   activeCitizenView?: CitizenView;
   isOnline?: boolean;
-  onExitCitizenPortal?: () => void;
+  onExitPortal: () => void;
   onNavigateCitizenView?: (view: CitizenView) => void;
+  onOpenPortal: (portal: Exclude<ActivePortal, 'landing'>) => void;
 }
 
 export function Navbar({
@@ -30,11 +32,12 @@ export function Navbar({
   onLanguageChange,
   t,
   citizenT,
-  inCitizenPortal = false,
+  activePortal,
   activeCitizenView = 'home',
   isOnline = true,
-  onExitCitizenPortal,
+  onExitPortal,
   onNavigateCitizenView,
+  onOpenPortal,
 }: NavbarProps) {
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -47,15 +50,32 @@ export function Navbar({
     onNavigateCitizenView?.(view);
   };
 
+  const inPortal = activePortal !== 'landing';
+
+  const portalBadgeLabel =
+    activePortal === 'citizen'
+      ? language === 'kn'
+        ? 'ನಾಗರಿಕ ಪೋರ್ಟಲ್'
+        : 'Citizen Portal'
+      : activePortal === 'panchayat'
+      ? language === 'kn'
+        ? 'ಪಂಚಾಯಿತಿ ಪ್ರದರ್ಶನ'
+        : 'Panchayat Demo'
+      : activePortal === 'journalist'
+      ? language === 'kn'
+        ? 'ಪತ್ರಕರ್ತರ ಪ್ರದರ್ಶನ'
+        : 'Journalist Demo'
+      : '';
+
   return (
     <header className="navbar-wrapper">
       <div className="container navbar-inner">
-        {inCitizenPortal ? (
+        {inPortal ? (
           <button
             type="button"
             className="brand-link brand-link-btn"
-            onClick={onExitCitizenPortal}
-            aria-label={citizenT?.nav.backToLanding ?? t.brand.wordmark}
+            onClick={onExitPortal}
+            aria-label={citizenT.nav.backToLanding}
           >
             <BrandEmblem className="brand-emblem" />
             <span className="brand-text">
@@ -82,56 +102,65 @@ export function Navbar({
         )}
 
         <div className="navbar-actions">
-          {inCitizenPortal && citizenT ? (
+          {inPortal ? (
             <>
+              <span className={`portal-context-pill portal-context-pill--${activePortal}`}>
+                {portalBadgeLabel}
+              </span>
+
               <span
                 className={`connectivity-pill ${isOnline ? 'is-online' : 'is-offline'}`}
                 role="status"
                 aria-live="polite"
               >
                 {isOnline ? (
-                  <WifiOnIcon width={17} height={17} />
+                  <WifiOnIcon width={16} height={16} />
                 ) : (
-                  <WifiOffIcon width={17} height={17} />
+                  <WifiOffIcon width={16} height={16} />
                 )}
                 <span>
                   {isOnline ? citizenT.nav.onlineStatus : citizenT.nav.offlineStatus}
                 </span>
               </span>
 
-              <nav className="nav-desktop" aria-label="Citizen portal navigation">
-                <button
-                  type="button"
-                  className={`nav-link nav-btn ${activeCitizenView === 'home' ? 'is-current' : ''}`}
-                  onClick={() => handleCitizenNav('home')}
-                >
-                  {citizenT.nav.citizenHome}
-                </button>
-                <button
-                  type="button"
-                  className={`nav-link nav-btn ${activeCitizenView === 'report' ? 'is-current' : ''}`}
-                  onClick={() => handleCitizenNav('report')}
-                >
-                  {citizenT.nav.reportIssue}
-                </button>
-                <button
-                  type="button"
-                  className={`nav-link nav-btn ${activeCitizenView === 'track' ? 'is-current' : ''}`}
-                  onClick={() => handleCitizenNav('track')}
-                >
-                  {citizenT.nav.trackComplaint}
-                </button>
-                <button
-                  type="button"
-                  className={`nav-link nav-btn ${activeCitizenView === 'help' ? 'is-current' : ''}`}
-                  onClick={() => handleCitizenNav('help')}
-                >
-                  {citizenT.nav.getHelp}
-                </button>
+              <nav className="nav-desktop" aria-label="Portal navigation">
+                {activePortal === 'citizen' && (
+                  <>
+                    <button
+                      type="button"
+                      className={`nav-link nav-btn ${activeCitizenView === 'home' ? 'is-current' : ''}`}
+                      onClick={() => handleCitizenNav('home')}
+                    >
+                      {citizenT.nav.citizenHome}
+                    </button>
+                    <button
+                      type="button"
+                      className={`nav-link nav-btn ${activeCitizenView === 'report' ? 'is-current' : ''}`}
+                      onClick={() => handleCitizenNav('report')}
+                    >
+                      {citizenT.nav.reportIssue}
+                    </button>
+                    <button
+                      type="button"
+                      className={`nav-link nav-btn ${activeCitizenView === 'track' ? 'is-current' : ''}`}
+                      onClick={() => handleCitizenNav('track')}
+                    >
+                      {citizenT.nav.trackComplaint}
+                    </button>
+                    <button
+                      type="button"
+                      className={`nav-link nav-btn ${activeCitizenView === 'help' ? 'is-current' : ''}`}
+                      onClick={() => handleCitizenNav('help')}
+                    >
+                      {citizenT.nav.getHelp}
+                    </button>
+                  </>
+                )}
+
                 <button
                   type="button"
                   className="nav-exit-btn"
-                  onClick={onExitCitizenPortal}
+                  onClick={onExitPortal}
                 >
                   <ArrowLeftIcon width={17} height={17} />
                   <span>{citizenT.nav.backToLanding}</span>
@@ -149,6 +178,13 @@ export function Navbar({
               <a href="#scope" className="nav-link">
                 {t.nav.scope}
               </a>
+              <button
+                type="button"
+                className="nav-quick-cta"
+                onClick={() => onOpenPortal('citizen')}
+              >
+                {language === 'kn' ? 'ದೂರು ದಾಖಲಿಸಿ' : 'Citizen App'}
+              </button>
             </nav>
           )}
 
@@ -195,42 +231,46 @@ export function Navbar({
           className="nav-mobile-drawer container"
           aria-label="Mobile navigation"
         >
-          {inCitizenPortal && citizenT ? (
+          {inPortal ? (
             <>
-              <button
-                type="button"
-                className={`nav-mobile-link nav-mobile-btn ${activeCitizenView === 'home' ? 'is-current' : ''}`}
-                onClick={() => handleCitizenNav('home')}
-              >
-                {citizenT.nav.citizenHome}
-              </button>
-              <button
-                type="button"
-                className={`nav-mobile-link nav-mobile-btn ${activeCitizenView === 'report' ? 'is-current' : ''}`}
-                onClick={() => handleCitizenNav('report')}
-              >
-                {citizenT.nav.reportIssue}
-              </button>
-              <button
-                type="button"
-                className={`nav-mobile-link nav-mobile-btn ${activeCitizenView === 'track' ? 'is-current' : ''}`}
-                onClick={() => handleCitizenNav('track')}
-              >
-                {citizenT.nav.trackComplaint}
-              </button>
-              <button
-                type="button"
-                className={`nav-mobile-link nav-mobile-btn ${activeCitizenView === 'help' ? 'is-current' : ''}`}
-                onClick={() => handleCitizenNav('help')}
-              >
-                {citizenT.nav.getHelp}
-              </button>
+              {activePortal === 'citizen' && (
+                <>
+                  <button
+                    type="button"
+                    className={`nav-mobile-link nav-mobile-btn ${activeCitizenView === 'home' ? 'is-current' : ''}`}
+                    onClick={() => handleCitizenNav('home')}
+                  >
+                    {citizenT.nav.citizenHome}
+                  </button>
+                  <button
+                    type="button"
+                    className={`nav-mobile-link nav-mobile-btn ${activeCitizenView === 'report' ? 'is-current' : ''}`}
+                    onClick={() => handleCitizenNav('report')}
+                  >
+                    {citizenT.nav.reportIssue}
+                  </button>
+                  <button
+                    type="button"
+                    className={`nav-mobile-link nav-mobile-btn ${activeCitizenView === 'track' ? 'is-current' : ''}`}
+                    onClick={() => handleCitizenNav('track')}
+                  >
+                    {citizenT.nav.trackComplaint}
+                  </button>
+                  <button
+                    type="button"
+                    className={`nav-mobile-link nav-mobile-btn ${activeCitizenView === 'help' ? 'is-current' : ''}`}
+                    onClick={() => handleCitizenNav('help')}
+                  >
+                    {citizenT.nav.getHelp}
+                  </button>
+                </>
+              )}
               <button
                 type="button"
                 className="nav-mobile-link nav-mobile-btn"
                 onClick={() => {
                   setMenuOpen(false);
-                  onExitCitizenPortal?.();
+                  onExitPortal();
                 }}
               >
                 <ArrowLeftIcon width={18} height={18} />
@@ -248,6 +288,16 @@ export function Navbar({
               <a href="#scope" className="nav-mobile-link" onClick={handleNavClick}>
                 {t.nav.scope}
               </a>
+              <button
+                type="button"
+                className="nav-mobile-link nav-mobile-btn is-current"
+                onClick={() => {
+                  setMenuOpen(false);
+                  onOpenPortal('citizen');
+                }}
+              >
+                <span>{language === 'kn' ? 'ನಾಗರಿಕ ಪೋರ್ಟಲ್ ತೆರೆಯಿರಿ' : 'Open Citizen Portal'}</span>
+              </button>
             </>
           )}
         </nav>

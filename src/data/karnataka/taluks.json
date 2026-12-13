@@ -1,0 +1,1682 @@
+[
+  {
+    "districtCode": "536",
+    "districtNameEnglish": "Dharwad",
+    "talukCode": "7080",
+    "nameEnglish": "Annigeri",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "539",
+    "districtNameEnglish": "Hassan",
+    "talukCode": "5558",
+    "nameEnglish": "Arkalgud",
+    "nameLocal": "ಅರಕಲಗೂಡು"
+  },
+  {
+    "districtCode": "539",
+    "districtNameEnglish": "Hassan",
+    "talukCode": "5555",
+    "nameEnglish": "Arsikere",
+    "nameLocal": "ಅರಸೀಕೆರೆ"
+  },
+  {
+    "districtCode": "527",
+    "districtNameEnglish": "Belagavi",
+    "talukCode": "5434",
+    "nameEnglish": "Athni",
+    "nameLocal": "ಅಥಣಿ"
+  },
+  {
+    "districtCode": "530",
+    "districtNameEnglish": "Vijayapura",
+    "talukCode": "7069",
+    "nameEnglish": "Babaleshwar",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "525",
+    "districtNameEnglish": "Bengaluru Urban",
+    "talukCode": "5542",
+    "nameEnglish": "Bengaluru North",
+    "nameLocal": "ಬೆಂಗಳೂರು ಉತ್ತರ"
+  },
+  {
+    "districtCode": "525",
+    "districtNameEnglish": "Bengaluru Urban",
+    "talukCode": "5543",
+    "nameEnglish": "Bengaluru South",
+    "nameLocal": "ಬೆಂಗಳೂರು ದಕ್ಷಿಣ"
+  },
+  {
+    "districtCode": "530",
+    "districtNameEnglish": "Vijayapura",
+    "talukCode": "7070",
+    "nameEnglish": "Chadachan",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "535",
+    "districtNameEnglish": "Davangere",
+    "talukCode": "5514",
+    "nameEnglish": "Channagiri",
+    "nameLocal": "ಚನ್ನಗಿರಿ"
+  },
+  {
+    "districtCode": "539",
+    "districtNameEnglish": "Hassan",
+    "talukCode": "5560",
+    "nameEnglish": "Channarayapatna",
+    "nameLocal": "ಚನ್ನರಾಯಪಟ್ಟಣ"
+  },
+  {
+    "districtCode": "526",
+    "districtNameEnglish": "Bengaluru Rural",
+    "talukCode": "5602",
+    "nameEnglish": "Dodda Ballapur",
+    "nameLocal": "ದೊಡ್ಡಬಳ್ಳಾಪುರ"
+  },
+  {
+    "districtCode": "537",
+    "districtNameEnglish": "Gadag",
+    "talukCode": "7082",
+    "nameEnglish": "Gajendragad",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "630",
+    "districtNameEnglish": "Chikkaballapura",
+    "talukCode": "5595",
+    "nameEnglish": "Gauribidanur",
+    "nameLocal": "ಗೌರಿಬಿದನೂರ"
+  },
+  {
+    "districtCode": "527",
+    "districtNameEnglish": "Belagavi",
+    "talukCode": "5436",
+    "nameEnglish": "Gokak",
+    "nameLocal": "ಗೋಕಾಕ"
+  },
+  {
+    "districtCode": "550",
+    "districtNameEnglish": "Uttara Kannada",
+    "talukCode": "5480",
+    "nameEnglish": "Haliyal",
+    "nameLocal": "ಹುಳಿಯಾಳ"
+  },
+  {
+    "districtCode": "738",
+    "districtNameEnglish": "Vijayanagar",
+    "talukCode": "5510",
+    "nameEnglish": "Harapanahalli",
+    "nameLocal": "ಹರಪನಹಳ್ಳಿ"
+  },
+  {
+    "districtCode": "535",
+    "districtNameEnglish": "Davangere",
+    "talukCode": "5509",
+    "nameEnglish": "Harihar",
+    "nameLocal": "ಹರಿಹರ"
+  },
+  {
+    "districtCode": "539",
+    "districtNameEnglish": "Hassan",
+    "talukCode": "5556",
+    "nameEnglish": "Hassan",
+    "nameLocal": "ಹಾಸನ"
+  },
+  {
+    "districtCode": "738",
+    "districtNameEnglish": "Vijayanagar",
+    "talukCode": "5498",
+    "nameEnglish": "Hosapete",
+    "nameLocal": "ಹೊಸಪೇಟೆ"
+  },
+  {
+    "districtCode": "536",
+    "districtNameEnglish": "Dharwad",
+    "talukCode": "7079",
+    "nameEnglish": "Hubballi Urban",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "527",
+    "districtNameEnglish": "Belagavi",
+    "talukCode": "5437",
+    "nameEnglish": "Hukeri",
+    "nameLocal": "ಹುಕ್ಕೇರಿ"
+  },
+  {
+    "districtCode": "529",
+    "districtNameEnglish": "Bidar",
+    "talukCode": "7086",
+    "nameEnglish": "Hulsoor",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "535",
+    "districtNameEnglish": "Davangere",
+    "talukCode": "5511",
+    "nameEnglish": "Jagalur",
+    "nameLocal": "ಜಗಳೂರು"
+  },
+  {
+    "districtCode": "524",
+    "districtNameEnglish": "Bagalkote",
+    "talukCode": "5443",
+    "nameEnglish": "Jamkhandi",
+    "nameLocal": "ಜಮಖಂಡಿ"
+  },
+  {
+    "districtCode": "549",
+    "districtNameEnglish": "Udupi",
+    "talukCode": "5524",
+    "nameEnglish": "Karkal",
+    "nameLocal": "ಕಾರ್ಕಳ"
+  },
+  {
+    "districtCode": "550",
+    "districtNameEnglish": "Uttara Kannada",
+    "talukCode": "5478",
+    "nameEnglish": "Karwar",
+    "nameLocal": "ಕಾರವಾರ"
+  },
+  {
+    "districtCode": "543",
+    "districtNameEnglish": "Koppal",
+    "talukCode": "5467",
+    "nameEnglish": "Koppal",
+    "nameLocal": "ಕೊಪ್ಪಳ"
+  },
+  {
+    "districtCode": "544",
+    "districtNameEnglish": "Mandya",
+    "talukCode": "5546",
+    "nameEnglish": "Krishnarajpet",
+    "nameLocal": "ಕೃಷ್ಣರಾಜಪೇಟೆ"
+  },
+  {
+    "districtCode": "541",
+    "districtNameEnglish": "Kodagu",
+    "talukCode": "5566",
+    "nameEnglish": "Madikeri",
+    "nameLocal": "ಮಡಿಕೇರಿ"
+  },
+  {
+    "districtCode": "631",
+    "districtNameEnglish": "Ramanagara",
+    "talukCode": "5605",
+    "nameEnglish": "Magadi",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "544",
+    "districtNameEnglish": "Mandya",
+    "talukCode": "5550",
+    "nameEnglish": "Mandya",
+    "nameLocal": "ಮಂಡ್ಯ"
+  },
+  {
+    "districtCode": "534",
+    "districtNameEnglish": "Dakshina Kannada",
+    "talukCode": "7102",
+    "nameEnglish": "Moodubidire",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "527",
+    "districtNameEnglish": "Belagavi",
+    "talukCode": "7099",
+    "nameEnglish": "Mudalgi",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "542",
+    "districtNameEnglish": "Kolar",
+    "talukCode": "5594",
+    "nameEnglish": "Mulbagal",
+    "nameLocal": "ಮುಳಬಾಗಿಲು"
+  },
+  {
+    "districtCode": "550",
+    "districtNameEnglish": "Uttara Kannada",
+    "talukCode": "5482",
+    "nameEnglish": "Mundgod",
+    "nameLocal": "ಮುಂಡಗೋಡ"
+  },
+  {
+    "districtCode": "544",
+    "districtNameEnglish": "Mandya",
+    "talukCode": "5547",
+    "nameEnglish": "Nagamangala",
+    "nameLocal": "ನಾಗಮಂಗಲ"
+  },
+  {
+    "districtCode": "545",
+    "districtNameEnglish": "Mysuru",
+    "talukCode": "5574",
+    "nameEnglish": "Nanjangud",
+    "nameLocal": "ನಂಜನಗೂಡು"
+  },
+  {
+    "districtCode": "530",
+    "districtNameEnglish": "Vijayapura",
+    "talukCode": "7075",
+    "nameEnglish": "Nidagundi",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "534",
+    "districtNameEnglish": "Dakshina Kannada",
+    "talukCode": "5564",
+    "nameEnglish": "Puttur",
+    "nameLocal": "ಪುತ್ತೂರು"
+  },
+  {
+    "districtCode": "540",
+    "districtNameEnglish": "Haveri",
+    "talukCode": "5489",
+    "nameEnglish": "Shiggaon",
+    "nameLocal": "ಶಿಗ್ಗಾವಿ"
+  },
+  {
+    "districtCode": "635",
+    "districtNameEnglish": "Yadgir",
+    "talukCode": "5587",
+    "nameEnglish": "Shorapur",
+    "nameLocal": "ಸುರಪುರ"
+  },
+  {
+    "districtCode": "630",
+    "districtNameEnglish": "Chikkaballapura",
+    "talukCode": "5599",
+    "nameEnglish": "Sidlaghatta",
+    "nameLocal": "ಶಿಡ್ಲಘಟ್ಟ"
+  },
+  {
+    "districtCode": "546",
+    "districtNameEnglish": "Raichur",
+    "talukCode": "5463",
+    "nameEnglish": "Sindhnur",
+    "nameLocal": "ಸಿಂದನೂರು"
+  },
+  {
+    "districtCode": "550",
+    "districtNameEnglish": "Uttara Kannada",
+    "talukCode": "5483",
+    "nameEnglish": "Sirsi",
+    "nameLocal": "ಶಿರಸಿ"
+  },
+  {
+    "districtCode": "532",
+    "districtNameEnglish": "Chikkamagaluru",
+    "talukCode": "5525",
+    "nameEnglish": "Sringeri",
+    "nameLocal": "ಶೃಂಗೇರಿ"
+  },
+  {
+    "districtCode": "542",
+    "districtNameEnglish": "Kolar",
+    "talukCode": "5590",
+    "nameEnglish": "Srinivaspur",
+    "nameLocal": "ಶ್ರೀನಿವಾಸಪುರ"
+  },
+  {
+    "districtCode": "524",
+    "districtNameEnglish": "Bagalkote",
+    "talukCode": "7398",
+    "nameEnglish": "Terdal",
+    "nameLocal": "ತೇರದಾಳ"
+  },
+  {
+    "districtCode": "549",
+    "districtNameEnglish": "Udupi",
+    "talukCode": "5523",
+    "nameEnglish": "Udupi",
+    "nameLocal": "ಉಡುಪಿ"
+  },
+  {
+    "districtCode": "525",
+    "districtNameEnglish": "Bengaluru Urban",
+    "talukCode": "7103",
+    "nameEnglish": "Yelahanka",
+    "nameLocal": "ಯಲಹಂಕ"
+  },
+  {
+    "districtCode": "543",
+    "districtNameEnglish": "Koppal",
+    "talukCode": "5464",
+    "nameEnglish": "Yelbarga",
+    "nameLocal": "ಯಲ್ಬುರ್ಗ"
+  },
+  {
+    "districtCode": "538",
+    "districtNameEnglish": "Kalaburagi",
+    "talukCode": "5581",
+    "nameEnglish": "Afzalpur",
+    "nameLocal": "ಅಫ್ಜಲ್‌ ಪುರ"
+  },
+  {
+    "districtCode": "532",
+    "districtNameEnglish": "Chikkamagaluru",
+    "talukCode": "7078",
+    "nameEnglish": "Ajjampura",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "539",
+    "districtNameEnglish": "Hassan",
+    "talukCode": "5557",
+    "nameEnglish": "Alur",
+    "nameLocal": "ಆಲೂರು"
+  },
+  {
+    "districtCode": "528",
+    "districtNameEnglish": "Ballari",
+    "talukCode": "5500",
+    "nameEnglish": "Ballari",
+    "nameLocal": "ಬಳ್ಳಾರಿ"
+  },
+  {
+    "districtCode": "527",
+    "districtNameEnglish": "Belagavi",
+    "talukCode": "5438",
+    "nameEnglish": "Belagavi",
+    "nameLocal": "ಬೆಳಗಾವಿ"
+  },
+  {
+    "districtCode": "534",
+    "districtNameEnglish": "Dakshina Kannada",
+    "talukCode": "5563",
+    "nameEnglish": "Beltangadi",
+    "nameLocal": "ಬೆಳ್ತಂಗಡಿ"
+  },
+  {
+    "districtCode": "525",
+    "districtNameEnglish": "Bengaluru Urban",
+    "talukCode": "5544",
+    "nameEnglish": "Bengaluru East",
+    "nameLocal": "ಬೆಂಗಳೂರು ಪೂರ್ವ"
+  },
+  {
+    "districtCode": "533",
+    "districtNameEnglish": "Chitradurga",
+    "talukCode": "5504",
+    "nameEnglish": "Challakere",
+    "nameLocal": "ಚೆಳ್ಳಕೆರೆ"
+  },
+  {
+    "districtCode": "531",
+    "districtNameEnglish": "Chamarajanagara",
+    "talukCode": "5577",
+    "nameEnglish": "Chamarajanagar",
+    "nameLocal": "ಚಾಮರಾಜನಗರ"
+  },
+  {
+    "districtCode": "630",
+    "districtNameEnglish": "Chikkaballapura",
+    "talukCode": "5596",
+    "nameEnglish": "Chikkaballapura",
+    "nameLocal": "ಚಿಕ್ಕಬಳ್ಳಾಪುರ"
+  },
+  {
+    "districtCode": "532",
+    "districtNameEnglish": "Chikkamagaluru",
+    "talukCode": "5530",
+    "nameEnglish": "Chikkamagaluru",
+    "nameLocal": "ಚಿಕ್ಕಮಗಳೂರು"
+  },
+  {
+    "districtCode": "548",
+    "districtNameEnglish": "Tumakuru",
+    "talukCode": "5532",
+    "nameEnglish": "Chiknayakanhalli",
+    "nameLocal": "ಚಿಕ್ಕನಾಯಕನಹಳ್ಳಿ"
+  },
+  {
+    "districtCode": "527",
+    "districtNameEnglish": "Belagavi",
+    "talukCode": "5433",
+    "nameEnglish": "Chikodi",
+    "nameLocal": "ಚಿಕ್ಕೋಡಿ"
+  },
+  {
+    "districtCode": "538",
+    "districtNameEnglish": "Kalaburagi",
+    "talukCode": "5583",
+    "nameEnglish": "Chincholi",
+    "nameLocal": "ಚಿಂಚೋಳಿ"
+  },
+  {
+    "districtCode": "529",
+    "districtNameEnglish": "Bidar",
+    "talukCode": "7084",
+    "nameEnglish": "Chitaguppa",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "535",
+    "districtNameEnglish": "Davangere",
+    "talukCode": "5512",
+    "nameEnglish": "Davanagere",
+    "nameLocal": "ದಾವಣಗೆರೆ"
+  },
+  {
+    "districtCode": "537",
+    "districtNameEnglish": "Gadag",
+    "talukCode": "5470",
+    "nameEnglish": "Gadag",
+    "nameLocal": "ಗದಗ"
+  },
+  {
+    "districtCode": "543",
+    "districtNameEnglish": "Koppal",
+    "talukCode": "5466",
+    "nameEnglish": "Gangawati",
+    "nameLocal": "ಗಂಗಾವತಿ"
+  },
+  {
+    "districtCode": "548",
+    "districtNameEnglish": "Tumakuru",
+    "talukCode": "5538",
+    "nameEnglish": "Gubbi",
+    "nameLocal": "ಗುಬ್ಬಿ"
+  },
+  {
+    "districtCode": "549",
+    "districtNameEnglish": "Udupi",
+    "talukCode": "7065",
+    "nameEnglish": "Hebri",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "540",
+    "districtNameEnglish": "Haveri",
+    "talukCode": "5494",
+    "nameEnglish": "Hirekerur",
+    "nameLocal": "ಹಿರೇಕೆರೂರು"
+  },
+  {
+    "districtCode": "539",
+    "districtNameEnglish": "Hassan",
+    "talukCode": "5559",
+    "nameEnglish": "Hole Narsipur",
+    "nameLocal": "ಹೊಳೆನರಸೀಪುರ"
+  },
+  {
+    "districtCode": "535",
+    "districtNameEnglish": "Davangere",
+    "talukCode": "5513",
+    "nameEnglish": "Honnali",
+    "nameLocal": "ಹೊನ್ನಳ್ಳಿ"
+  },
+  {
+    "districtCode": "547",
+    "districtNameEnglish": "Shivamogga",
+    "talukCode": "5518",
+    "nameEnglish": "Hosanagara",
+    "nameLocal": "ಹೊಸನಗರ"
+  },
+  {
+    "districtCode": "524",
+    "districtNameEnglish": "Bagalkote",
+    "talukCode": "7062",
+    "nameEnglish": "Ilkal",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "532",
+    "districtNameEnglish": "Chikkamagaluru",
+    "talukCode": "5529",
+    "nameEnglish": "Kadur",
+    "nameLocal": "ಕಡೂರು"
+  },
+  {
+    "districtCode": "527",
+    "districtNameEnglish": "Belagavi",
+    "talukCode": "7100",
+    "nameEnglish": "Kagwad",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "538",
+    "districtNameEnglish": "Kalaburagi",
+    "talukCode": "5582",
+    "nameEnglish": "Kalaburagi",
+    "nameLocal": "ಕಲಬುರಗಿ"
+  },
+  {
+    "districtCode": "538",
+    "districtNameEnglish": "Kalaburagi",
+    "talukCode": "7090",
+    "nameEnglish": "Kamalapur",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "543",
+    "districtNameEnglish": "Koppal",
+    "talukCode": "7091",
+    "nameEnglish": "Kanakagiri",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "631",
+    "districtNameEnglish": "Ramanagara",
+    "talukCode": "5608",
+    "nameEnglish": "Kanakapura",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "549",
+    "districtNameEnglish": "Udupi",
+    "talukCode": "7067",
+    "nameEnglish": "Kapu",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "543",
+    "districtNameEnglish": "Koppal",
+    "talukCode": "7092",
+    "nameEnglish": "Karatagi",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "532",
+    "districtNameEnglish": "Chikkamagaluru",
+    "talukCode": "5526",
+    "nameEnglish": "Koppa",
+    "nameLocal": "ಕೊಪ್ಪ"
+  },
+  {
+    "districtCode": "548",
+    "districtNameEnglish": "Tumakuru",
+    "talukCode": "5541",
+    "nameEnglish": "Kunigal",
+    "nameLocal": "ಕುಣಿಗಲ್‌"
+  },
+  {
+    "districtCode": "528",
+    "districtNameEnglish": "Ballari",
+    "talukCode": "7109",
+    "nameEnglish": "Kurugodu",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "546",
+    "districtNameEnglish": "Raichur",
+    "talukCode": "5459",
+    "nameEnglish": "Lingsugur",
+    "nameLocal": "ಲಿಂಗಸೂಗುರ"
+  },
+  {
+    "districtCode": "548",
+    "districtNameEnglish": "Tumakuru",
+    "talukCode": "5535",
+    "nameEnglish": "Madhugiri",
+    "nameLocal": "ಮಧುಗಿರಿ"
+  },
+  {
+    "districtCode": "534",
+    "districtNameEnglish": "Dakshina Kannada",
+    "talukCode": "5561",
+    "nameEnglish": "Mangaluru",
+    "nameLocal": "ಮಂಗಳೂರು"
+  },
+  {
+    "districtCode": "530",
+    "districtNameEnglish": "Vijayapura",
+    "talukCode": "5453",
+    "nameEnglish": "Muddebihal",
+    "nameLocal": "ಮುದ್ದೇಬಿಹಾಳ"
+  },
+  {
+    "districtCode": "532",
+    "districtNameEnglish": "Chikkamagaluru",
+    "talukCode": "5531",
+    "nameEnglish": "Mudigere",
+    "nameLocal": "ಮೂಡಿಗೆರೆ"
+  },
+  {
+    "districtCode": "535",
+    "districtNameEnglish": "Davangere",
+    "talukCode": "7076",
+    "nameEnglish": "Nyamathi",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "544",
+    "districtNameEnglish": "Mandya",
+    "talukCode": "5548",
+    "nameEnglish": "Pandavapura",
+    "nameLocal": "ಪಾಂಡವಪುರ"
+  },
+  {
+    "districtCode": "524",
+    "districtNameEnglish": "Bagalkote",
+    "talukCode": "7063",
+    "nameEnglish": "Rabakavi Banahatti",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "546",
+    "districtNameEnglish": "Raichur",
+    "talukCode": "5461",
+    "nameEnglish": "Raichur",
+    "nameLocal": "ರಾಯಚೂರು"
+  },
+  {
+    "districtCode": "540",
+    "districtNameEnglish": "Haveri",
+    "talukCode": "7106",
+    "nameEnglish": "Rattihalli",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "528",
+    "districtNameEnglish": "Ballari",
+    "talukCode": "5501",
+    "nameEnglish": "Sandur",
+    "nameLocal": "ಸಂಡೂರು"
+  },
+  {
+    "districtCode": "544",
+    "districtNameEnglish": "Mandya",
+    "talukCode": "5549",
+    "nameEnglish": "Shrirangapattana",
+    "nameLocal": "ಶ್ರೀರಂಗಪಟ್ಟಣ"
+  },
+  {
+    "districtCode": "541",
+    "districtNameEnglish": "Kodagu",
+    "talukCode": "5567",
+    "nameEnglish": "Somvarpet",
+    "nameLocal": "ಸೊಮವಾರಪೇಟೆ"
+  },
+  {
+    "districtCode": "547",
+    "districtNameEnglish": "Shivamogga",
+    "talukCode": "5516",
+    "nameEnglish": "Sorab",
+    "nameLocal": "ಸೊರಬ"
+  },
+  {
+    "districtCode": "550",
+    "districtNameEnglish": "Uttara Kannada",
+    "talukCode": "5479",
+    "nameEnglish": "Supa",
+    "nameLocal": "ಜೊಯ್ಡಾ(ಸುಪಾ)"
+  },
+  {
+    "districtCode": "530",
+    "districtNameEnglish": "Vijayapura",
+    "talukCode": "7074",
+    "nameEnglish": "Tikota",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "548",
+    "districtNameEnglish": "Tumakuru",
+    "talukCode": "5539",
+    "nameEnglish": "Tiptur",
+    "nameLocal": "ತಿಪಟೂರ"
+  },
+  {
+    "districtCode": "635",
+    "districtNameEnglish": "Yadgir",
+    "talukCode": "7095",
+    "nameEnglish": "Wadagera",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "538",
+    "districtNameEnglish": "Kalaburagi",
+    "talukCode": "7089",
+    "nameEnglish": "Yadrami",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "538",
+    "districtNameEnglish": "Kalaburagi",
+    "talukCode": "5580",
+    "nameEnglish": "Aland",
+    "nameLocal": "ಅಳಂದ"
+  },
+  {
+    "districtCode": "550",
+    "districtNameEnglish": "Uttara Kannada",
+    "talukCode": "5484",
+    "nameEnglish": "Ankola",
+    "nameLocal": "ಅಂಕೋಲಾ"
+  },
+  {
+    "districtCode": "524",
+    "districtNameEnglish": "Bagalkote",
+    "talukCode": "5447",
+    "nameEnglish": "Bagalkot",
+    "nameLocal": "ಬಾಗಲಕೋಟ"
+  },
+  {
+    "districtCode": "630",
+    "districtNameEnglish": "Chikkaballapura",
+    "talukCode": "5598",
+    "nameEnglish": "Bagepalli",
+    "nameLocal": "ಬಾಗೆಪಲ್ಲಿ"
+  },
+  {
+    "districtCode": "527",
+    "districtNameEnglish": "Belagavi",
+    "talukCode": "5440",
+    "nameEnglish": "Bailahongala",
+    "nameLocal": "ಬೈಲಹೊಂಗಲ"
+  },
+  {
+    "districtCode": "549",
+    "districtNameEnglish": "Udupi",
+    "talukCode": "7066",
+    "nameEnglish": "Bainduru",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "529",
+    "districtNameEnglish": "Bidar",
+    "talukCode": "5454",
+    "nameEnglish": "Basavakalyan",
+    "nameLocal": "ಬಸವಕಲ್ಯಾಣ"
+  },
+  {
+    "districtCode": "539",
+    "districtNameEnglish": "Hassan",
+    "talukCode": "5554",
+    "nameEnglish": "Belur",
+    "nameLocal": "ಬೇಲೂರು"
+  },
+  {
+    "districtCode": "547",
+    "districtNameEnglish": "Shivamogga",
+    "talukCode": "5521",
+    "nameEnglish": "Bhadravati",
+    "nameLocal": "ಭದ್ರಾವತಿ"
+  },
+  {
+    "districtCode": "550",
+    "districtNameEnglish": "Uttara Kannada",
+    "talukCode": "5488",
+    "nameEnglish": "Bhatkal",
+    "nameLocal": "ಭಟ್ಕಳ"
+  },
+  {
+    "districtCode": "529",
+    "districtNameEnglish": "Bidar",
+    "talukCode": "5457",
+    "nameEnglish": "Bidar",
+    "nameLocal": "ಬೀದರ್"
+  },
+  {
+    "districtCode": "524",
+    "districtNameEnglish": "Bagalkote",
+    "talukCode": "5444",
+    "nameEnglish": "Bilgi",
+    "nameLocal": "ಬಿಳಗಿ"
+  },
+  {
+    "districtCode": "631",
+    "districtNameEnglish": "Ramanagara",
+    "talukCode": "5607",
+    "nameEnglish": "Channapatna",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "533",
+    "districtNameEnglish": "Chitradurga",
+    "talukCode": "5505",
+    "nameEnglish": "Chitradurga",
+    "nameLocal": "ಚಿತ್ರದುರ್ಗ"
+  },
+  {
+    "districtCode": "546",
+    "districtNameEnglish": "Raichur",
+    "talukCode": "5460",
+    "nameEnglish": "Devadurga",
+    "nameLocal": "ದೇವದುರ್ಗ"
+  },
+  {
+    "districtCode": "738",
+    "districtNameEnglish": "Vijayanagar",
+    "talukCode": "5496",
+    "nameEnglish": "Hadagalli",
+    "nameLocal": "ಹಡಗಲ್ಲಿ"
+  },
+  {
+    "districtCode": "738",
+    "districtNameEnglish": "Vijayanagar",
+    "talukCode": "5497",
+    "nameEnglish": "Hagaribommanahalli",
+    "nameLocal": "ಹಗರಿ ಬೊಮ್ಮನಹಳ್ಳಿ"
+  },
+  {
+    "districtCode": "545",
+    "districtNameEnglish": "Mysuru",
+    "talukCode": "5573",
+    "nameEnglish": "Heggadadevankote",
+    "nameLocal": "ಹೆಗ್ಗಡದೇವನಕೋಟೆ"
+  },
+  {
+    "districtCode": "533",
+    "districtNameEnglish": "Chitradurga",
+    "talukCode": "5506",
+    "nameEnglish": "Holalkere",
+    "nameLocal": "ಹೊಳಲಕೆರೆ"
+  },
+  {
+    "districtCode": "550",
+    "districtNameEnglish": "Uttara Kannada",
+    "talukCode": "5487",
+    "nameEnglish": "Honavar",
+    "nameLocal": "ಹೊನ್ನಾವರ"
+  },
+  {
+    "districtCode": "526",
+    "districtNameEnglish": "Bengaluru Rural",
+    "talukCode": "5604",
+    "nameEnglish": "Hosakote",
+    "nameLocal": "ಹೊಸಕೋಟೆ"
+  },
+  {
+    "districtCode": "533",
+    "districtNameEnglish": "Chitradurga",
+    "talukCode": "5507",
+    "nameEnglish": "Hosdurga",
+    "nameLocal": "ಹೊಸದುರ್ಗ"
+  },
+  {
+    "districtCode": "536",
+    "districtNameEnglish": "Dharwad",
+    "talukCode": "5475",
+    "nameEnglish": "Hubballi",
+    "nameLocal": "ಹುಬಳ್ಳಿ"
+  },
+  {
+    "districtCode": "635",
+    "districtNameEnglish": "Yadgir",
+    "talukCode": "7096",
+    "nameEnglish": "Hunasagi",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "524",
+    "districtNameEnglish": "Bagalkote",
+    "talukCode": "5448",
+    "nameEnglish": "Hungund",
+    "nameLocal": "ಹುನಗುಂದ"
+  },
+  {
+    "districtCode": "530",
+    "districtNameEnglish": "Vijayapura",
+    "talukCode": "5450",
+    "nameEnglish": "Indi",
+    "nameLocal": "ಇಂಡಿ"
+  },
+  {
+    "districtCode": "534",
+    "districtNameEnglish": "Dakshina Kannada",
+    "talukCode": "7104",
+    "nameEnglish": "Kadaba",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "532",
+    "districtNameEnglish": "Chikkamagaluru",
+    "talukCode": "7194",
+    "nameEnglish": "Kalasa",
+    "nameLocal": "Kalasa"
+  },
+  {
+    "districtCode": "536",
+    "districtNameEnglish": "Dharwad",
+    "talukCode": "5476",
+    "nameEnglish": "Kalghatgi",
+    "nameLocal": "ಕಲಘಟಗಿ"
+  },
+  {
+    "districtCode": "548",
+    "districtNameEnglish": "Tumakuru",
+    "talukCode": "5536",
+    "nameEnglish": "Koratagere",
+    "nameLocal": "ಕೊರಟಗೆರೆ"
+  },
+  {
+    "districtCode": "738",
+    "districtNameEnglish": "Vijayanagar",
+    "talukCode": "7108",
+    "nameEnglish": "Kotturu",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "549",
+    "districtNameEnglish": "Udupi",
+    "talukCode": "5522",
+    "nameEnglish": "Kundapura",
+    "nameLocal": "ಕುಂದಾಪುರ"
+  },
+  {
+    "districtCode": "543",
+    "districtNameEnglish": "Koppal",
+    "talukCode": "5465",
+    "nameEnglish": "Kushtagi",
+    "nameLocal": "ಕುಷ್ಟಗಿ"
+  },
+  {
+    "districtCode": "542",
+    "districtNameEnglish": "Kolar",
+    "talukCode": "5592",
+    "nameEnglish": "Malur",
+    "nameLocal": "ಮಾಲೂರು"
+  },
+  {
+    "districtCode": "526",
+    "districtNameEnglish": "Bengaluru Rural",
+    "talukCode": "5601",
+    "nameEnglish": "Nelamangala",
+    "nameLocal": "ನೆಲಮಂಗಲ"
+  },
+  {
+    "districtCode": "631",
+    "districtNameEnglish": "Ramanagara",
+    "talukCode": "5606",
+    "nameEnglish": "Ramanagara",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "527",
+    "districtNameEnglish": "Belagavi",
+    "talukCode": "5435",
+    "nameEnglish": "Raybag",
+    "nameLocal": "ರಾಯಬಾಗ"
+  },
+  {
+    "districtCode": "547",
+    "districtNameEnglish": "Shivamogga",
+    "talukCode": "5515",
+    "nameEnglish": "Sagar",
+    "nameLocal": "ಸಾಗರ"
+  },
+  {
+    "districtCode": "527",
+    "districtNameEnglish": "Belagavi",
+    "talukCode": "5441",
+    "nameEnglish": "Savadatti",
+    "nameLocal": "ಸವದತ್ತಿ"
+  },
+  {
+    "districtCode": "540",
+    "districtNameEnglish": "Haveri",
+    "talukCode": "5490",
+    "nameEnglish": "Savanur",
+    "nameLocal": "ಸವಣೂರು"
+  },
+  {
+    "districtCode": "538",
+    "districtNameEnglish": "Kalaburagi",
+    "talukCode": "5584",
+    "nameEnglish": "Sedam",
+    "nameLocal": "ಸೆಡಂ"
+  },
+  {
+    "districtCode": "550",
+    "districtNameEnglish": "Uttara Kannada",
+    "talukCode": "5486",
+    "nameEnglish": "Siddapur",
+    "nameLocal": "ಸಿದ್ದಾಪುರ"
+  },
+  {
+    "districtCode": "547",
+    "districtNameEnglish": "Shivamogga",
+    "talukCode": "5519",
+    "nameEnglish": "Tirthahalli",
+    "nameLocal": "ತೀರ್ಥಹಳ್ಳಿ"
+  },
+  {
+    "districtCode": "545",
+    "districtNameEnglish": "Mysuru",
+    "talukCode": "5575",
+    "nameEnglish": "Tirumakudal - Narsipur",
+    "nameLocal": "ಟಿ. ನರಸೀಪುರ"
+  },
+  {
+    "districtCode": "548",
+    "districtNameEnglish": "Tumakuru",
+    "talukCode": "5537",
+    "nameEnglish": "Tumakuru",
+    "nameLocal": "ತುಮಕೂರು"
+  },
+  {
+    "districtCode": "541",
+    "districtNameEnglish": "Kodagu",
+    "talukCode": "5568",
+    "nameEnglish": "Virajpet",
+    "nameLocal": "ವಿರಾಜಪೇಟೆ"
+  },
+  {
+    "districtCode": "550",
+    "districtNameEnglish": "Uttara Kannada",
+    "talukCode": "5481",
+    "nameEnglish": "Yellapur",
+    "nameLocal": "ಯಲ್ಲಾಪುರ"
+  },
+  {
+    "districtCode": "530",
+    "districtNameEnglish": "Vijayapura",
+    "talukCode": "7123",
+    "nameEnglish": "Almel",
+    "nameLocal": "ALMEL"
+  },
+  {
+    "districtCode": "542",
+    "districtNameEnglish": "Kolar",
+    "talukCode": "5593",
+    "nameEnglish": "Bangarapet",
+    "nameLocal": "ಬಂಗಾರಪೇಟೆ"
+  },
+  {
+    "districtCode": "534",
+    "districtNameEnglish": "Dakshina Kannada",
+    "talukCode": "5562",
+    "nameEnglish": "Bantval",
+    "nameLocal": "ಬಂಟ್ವಾಳ"
+  },
+  {
+    "districtCode": "530",
+    "districtNameEnglish": "Vijayapura",
+    "talukCode": "5452",
+    "nameEnglish": "Basavana Bagevadi",
+    "nameLocal": "ಬಸವನ ಬಾಗೇವಾಡಿ"
+  },
+  {
+    "districtCode": "529",
+    "districtNameEnglish": "Bidar",
+    "talukCode": "5455",
+    "nameEnglish": "Bhalki",
+    "nameLocal": "ಬಾಲ್ಕಿ"
+  },
+  {
+    "districtCode": "549",
+    "districtNameEnglish": "Udupi",
+    "talukCode": "7068",
+    "nameEnglish": "Brahmavara",
+    "nameLocal": "ಬ್ರಹ್ಮಾವರ"
+  },
+  {
+    "districtCode": "540",
+    "districtNameEnglish": "Haveri",
+    "talukCode": "5493",
+    "nameEnglish": "Byadgi",
+    "nameLocal": "ಬ್ಯಾಡಗಿ"
+  },
+  {
+    "districtCode": "630",
+    "districtNameEnglish": "Chikkaballapura",
+    "talukCode": "5600",
+    "nameEnglish": "Chintamani",
+    "nameLocal": "ಚಿಂತಾಮಣಿ"
+  },
+  {
+    "districtCode": "526",
+    "districtNameEnglish": "Bengaluru Rural",
+    "talukCode": "5603",
+    "nameEnglish": "Devanahalli",
+    "nameLocal": "ದೇವನಹಳ್ಳಿ"
+  },
+  {
+    "districtCode": "530",
+    "districtNameEnglish": "Vijayapura",
+    "talukCode": "7071",
+    "nameEnglish": "Devara Hipparagi",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "536",
+    "districtNameEnglish": "Dharwad",
+    "talukCode": "5473",
+    "nameEnglish": "Dharwad",
+    "nameLocal": "ಧಾರವಾಡ"
+  },
+  {
+    "districtCode": "540",
+    "districtNameEnglish": "Haveri",
+    "talukCode": "5491",
+    "nameEnglish": "Hangal",
+    "nameLocal": "ಹಾನಗಲ್‌"
+  },
+  {
+    "districtCode": "531",
+    "districtNameEnglish": "Chamarajanagara",
+    "talukCode": "7077",
+    "nameEnglish": "Hanur",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "529",
+    "districtNameEnglish": "Bidar",
+    "talukCode": "5458",
+    "nameEnglish": "Homnabad",
+    "nameLocal": "ಹುಮನಾಬಾದ"
+  },
+  {
+    "districtCode": "545",
+    "districtNameEnglish": "Mysuru",
+    "talukCode": "5570",
+    "nameEnglish": "Hunsur",
+    "nameLocal": "ಹುಣಸೂರು"
+  },
+  {
+    "districtCode": "538",
+    "districtNameEnglish": "Kalaburagi",
+    "talukCode": "5586",
+    "nameEnglish": "Jevargi",
+    "nameLocal": "ಜೆವರಗಿ"
+  },
+  {
+    "districtCode": "538",
+    "districtNameEnglish": "Kalaburagi",
+    "talukCode": "7087",
+    "nameEnglish": "Kalagi",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "529",
+    "districtNameEnglish": "Bidar",
+    "talukCode": "7085",
+    "nameEnglish": "Kamalnagar",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "528",
+    "districtNameEnglish": "Ballari",
+    "talukCode": "7107",
+    "nameEnglish": "Kampli",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "527",
+    "districtNameEnglish": "Belagavi",
+    "talukCode": "5439",
+    "nameEnglish": "Khanapur",
+    "nameLocal": "ಖಾನಾಪುರ"
+  },
+  {
+    "districtCode": "530",
+    "districtNameEnglish": "Vijayapura",
+    "talukCode": "7072",
+    "nameEnglish": "Kolhar",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "531",
+    "districtNameEnglish": "Chamarajanagara",
+    "talukCode": "5579",
+    "nameEnglish": "Kollegal",
+    "nameLocal": "ಕೊಳ್ಳೆಗಾಲ"
+  },
+  {
+    "districtCode": "545",
+    "districtNameEnglish": "Mysuru",
+    "talukCode": "5571",
+    "nameEnglish": "Krishnarajanagara",
+    "nameLocal": "ಕೃಷ್ಣರಾಜನಗರ"
+  },
+  {
+    "districtCode": "543",
+    "districtNameEnglish": "Koppal",
+    "talukCode": "7093",
+    "nameEnglish": "Kukunoor",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "550",
+    "districtNameEnglish": "Uttara Kannada",
+    "talukCode": "5485",
+    "nameEnglish": "Kumta",
+    "nameLocal": "ಕುಮಟಾ"
+  },
+  {
+    "districtCode": "536",
+    "districtNameEnglish": "Dharwad",
+    "talukCode": "5477",
+    "nameEnglish": "Kundgol",
+    "nameLocal": "ಕುಂದಗೋಳ"
+  },
+  {
+    "districtCode": "537",
+    "districtNameEnglish": "Gadag",
+    "talukCode": "7083",
+    "nameEnglish": "Laxmeshwar",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "630",
+    "districtNameEnglish": "Chikkaballapura",
+    "talukCode": "7404",
+    "nameEnglish": "Manchenahalli",
+    "nameLocal": "ಮಂಚೇನಹಳ್ಳಿ"
+  },
+  {
+    "districtCode": "524",
+    "districtNameEnglish": "Bagalkote",
+    "talukCode": "5445",
+    "nameEnglish": "Mudhol",
+    "nameLocal": "ಮುಧೋಳ"
+  },
+  {
+    "districtCode": "534",
+    "districtNameEnglish": "Dakshina Kannada",
+    "talukCode": "7198",
+    "nameEnglish": "Mulki",
+    "nameLocal": "MULKI"
+  },
+  {
+    "districtCode": "537",
+    "districtNameEnglish": "Gadag",
+    "talukCode": "5472",
+    "nameEnglish": "Mundargi",
+    "nameLocal": "ಮುಂಡರಗಿ"
+  },
+  {
+    "districtCode": "532",
+    "districtNameEnglish": "Chikkamagaluru",
+    "talukCode": "5527",
+    "nameEnglish": "Narasimharajapura",
+    "nameLocal": "ನರಸಿಂಹರಾಜಪುರ"
+  },
+  {
+    "districtCode": "537",
+    "districtNameEnglish": "Gadag",
+    "talukCode": "5468",
+    "nameEnglish": "Nargund",
+    "nameLocal": "ನರಗುಂದ"
+  },
+  {
+    "districtCode": "527",
+    "districtNameEnglish": "Belagavi",
+    "talukCode": "7105",
+    "nameEnglish": "Nippani",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "548",
+    "districtNameEnglish": "Tumakuru",
+    "talukCode": "5534",
+    "nameEnglish": "Pavagada",
+    "nameLocal": "ಪಾವಗಡ"
+  },
+  {
+    "districtCode": "541",
+    "districtNameEnglish": "Kodagu",
+    "talukCode": "7125",
+    "nameEnglish": "Ponnampet",
+    "nameLocal": "PONNAMPET"
+  },
+  {
+    "districtCode": "527",
+    "districtNameEnglish": "Belagavi",
+    "talukCode": "5442",
+    "nameEnglish": "Ramdurg",
+    "nameLocal": "ರಾಮದುರ್ಗ"
+  },
+  {
+    "districtCode": "540",
+    "districtNameEnglish": "Haveri",
+    "talukCode": "5495",
+    "nameEnglish": "Ranibennur",
+    "nameLocal": "ರಾಣೆಬೆನ್ನೂರು"
+  },
+  {
+    "districtCode": "545",
+    "districtNameEnglish": "Mysuru",
+    "talukCode": "7230",
+    "nameEnglish": "Saligrama",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "545",
+    "districtNameEnglish": "Mysuru",
+    "talukCode": "7098",
+    "nameEnglish": "Saraguru",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "538",
+    "districtNameEnglish": "Kalaburagi",
+    "talukCode": "7088",
+    "nameEnglish": "Shahabad",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "547",
+    "districtNameEnglish": "Shivamogga",
+    "talukCode": "5517",
+    "nameEnglish": "Shikarpur",
+    "nameLocal": "ಶಿಕಾರಿಪುರ"
+  },
+  {
+    "districtCode": "537",
+    "districtNameEnglish": "Gadag",
+    "talukCode": "5471",
+    "nameEnglish": "Shirhatti",
+    "nameLocal": "ಶಿರಹಟ್ಟಿ"
+  },
+  {
+    "districtCode": "528",
+    "districtNameEnglish": "Ballari",
+    "talukCode": "5499",
+    "nameEnglish": "Siruguppa",
+    "nameLocal": "ಸಿರುಗುಪ್ಪ"
+  },
+  {
+    "districtCode": "534",
+    "districtNameEnglish": "Dakshina Kannada",
+    "talukCode": "5565",
+    "nameEnglish": "Sulya",
+    "nameLocal": "ಸುಳ್ಯ"
+  },
+  {
+    "districtCode": "534",
+    "districtNameEnglish": "Dakshina Kannada",
+    "talukCode": "7197",
+    "nameEnglish": "Ullala",
+    "nameLocal": "ULLALA"
+  },
+  {
+    "districtCode": "527",
+    "districtNameEnglish": "Belagavi",
+    "talukCode": "7195",
+    "nameEnglish": "Yaragatti",
+    "nameLocal": "YARAGATTI"
+  },
+  {
+    "districtCode": "531",
+    "districtNameEnglish": "Chamarajanagara",
+    "talukCode": "5578",
+    "nameEnglish": "Yelandur",
+    "nameLocal": "ಯಳಂದೂರು"
+  },
+  {
+    "districtCode": "536",
+    "districtNameEnglish": "Dharwad",
+    "talukCode": "7081",
+    "nameEnglish": "Alnavar",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "525",
+    "districtNameEnglish": "Bengaluru Urban",
+    "talukCode": "5545",
+    "nameEnglish": "Anekal",
+    "nameLocal": "ಆನೇಕಲ್"
+  },
+  {
+    "districtCode": "546",
+    "districtNameEnglish": "Raichur",
+    "talukCode": "7403",
+    "nameEnglish": "Arakera",
+    "nameLocal": "ಅರೆಕೇರಾ"
+  },
+  {
+    "districtCode": "529",
+    "districtNameEnglish": "Bidar",
+    "talukCode": "5456",
+    "nameEnglish": "Aurad",
+    "nameLocal": "ಔರಾದ"
+  },
+  {
+    "districtCode": "524",
+    "districtNameEnglish": "Bagalkote",
+    "talukCode": "5446",
+    "nameEnglish": "Badami",
+    "nameLocal": "ಬಾದಾಮಿ"
+  },
+  {
+    "districtCode": "630",
+    "districtNameEnglish": "Chikkaballapura",
+    "talukCode": "7407",
+    "nameEnglish": "Chelur",
+    "nameLocal": "ಚೇಳೂರು"
+  },
+  {
+    "districtCode": "538",
+    "districtNameEnglish": "Kalaburagi",
+    "talukCode": "5585",
+    "nameEnglish": "Chittapur",
+    "nameLocal": "ಚಿತಾಪುರ"
+  },
+  {
+    "districtCode": "550",
+    "districtNameEnglish": "Uttara Kannada",
+    "talukCode": "7064",
+    "nameEnglish": "Dandeli",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "630",
+    "districtNameEnglish": "Chikkaballapura",
+    "talukCode": "5597",
+    "nameEnglish": "Gudibanda",
+    "nameLocal": "ಗುಡಿಬಂಡಾ"
+  },
+  {
+    "districtCode": "524",
+    "districtNameEnglish": "Bagalkote",
+    "talukCode": "7061",
+    "nameEnglish": "Guledgudda",
+    "nameLocal": "ಗುಳೇದಗುಡ್ಡ"
+  },
+  {
+    "districtCode": "531",
+    "districtNameEnglish": "Chamarajanagara",
+    "talukCode": "5576",
+    "nameEnglish": "Gundlupet",
+    "nameLocal": "ಗುಂಡ್ಲುಪೇಟೆ"
+  },
+  {
+    "districtCode": "635",
+    "districtNameEnglish": "Yadgir",
+    "talukCode": "7094",
+    "nameEnglish": "Gurumitkal",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "631",
+    "districtNameEnglish": "Ramanagara",
+    "talukCode": "7196",
+    "nameEnglish": "Harohalli",
+    "nameLocal": "HAROHALLI"
+  },
+  {
+    "districtCode": "540",
+    "districtNameEnglish": "Haveri",
+    "talukCode": "5492",
+    "nameEnglish": "Haveri",
+    "nameLocal": "ಹಾವೇರಿ"
+  },
+  {
+    "districtCode": "533",
+    "districtNameEnglish": "Chitradurga",
+    "talukCode": "5508",
+    "nameEnglish": "Hiriyur",
+    "nameLocal": "ಹಿರಿಯೂರು"
+  },
+  {
+    "districtCode": "527",
+    "districtNameEnglish": "Belagavi",
+    "talukCode": "7043",
+    "nameEnglish": "Kittur",
+    "nameLocal": "ಕಿತ್ತೂರು"
+  },
+  {
+    "districtCode": "542",
+    "districtNameEnglish": "Kolar",
+    "talukCode": "5591",
+    "nameEnglish": "Kolar",
+    "nameLocal": "ಕೋಲಾರ"
+  },
+  {
+    "districtCode": "542",
+    "districtNameEnglish": "Kolar",
+    "talukCode": "7002",
+    "nameEnglish": "Kolar Gold Field",
+    "nameLocal": "ಕೋಲಾರ ಗೋಲ್ಡ್ ಫೀಲ್ಡ್"
+  },
+  {
+    "districtCode": "738",
+    "districtNameEnglish": "Vijayanagar",
+    "talukCode": "5502",
+    "nameEnglish": "Kudligi",
+    "nameLocal": "ಕೂಡ್ಲಿಗಿ"
+  },
+  {
+    "districtCode": "541",
+    "districtNameEnglish": "Kodagu",
+    "talukCode": "7124",
+    "nameEnglish": "Kushalanagar",
+    "nameLocal": "KUSHALANAGAR"
+  },
+  {
+    "districtCode": "544",
+    "districtNameEnglish": "Mandya",
+    "talukCode": "5551",
+    "nameEnglish": "Maddur",
+    "nameLocal": "ಮದ್ದೂರು"
+  },
+  {
+    "districtCode": "544",
+    "districtNameEnglish": "Mandya",
+    "talukCode": "5552",
+    "nameEnglish": "Malavalli",
+    "nameLocal": "ಮಳವಳ್ಳಿ"
+  },
+  {
+    "districtCode": "546",
+    "districtNameEnglish": "Raichur",
+    "talukCode": "5462",
+    "nameEnglish": "Manvi",
+    "nameLocal": "ಮಾನ್ವಿ"
+  },
+  {
+    "districtCode": "546",
+    "districtNameEnglish": "Raichur",
+    "talukCode": "7101",
+    "nameEnglish": "Maski",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "533",
+    "districtNameEnglish": "Chitradurga",
+    "talukCode": "5503",
+    "nameEnglish": "Molakalmuru",
+    "nameLocal": "ಮೊಳಕಲ್ಮುರು"
+  },
+  {
+    "districtCode": "545",
+    "districtNameEnglish": "Mysuru",
+    "talukCode": "5572",
+    "nameEnglish": "Mysuru",
+    "nameLocal": "ಮೈಸೂರು"
+  },
+  {
+    "districtCode": "536",
+    "districtNameEnglish": "Dharwad",
+    "talukCode": "5474",
+    "nameEnglish": "Navalgund",
+    "nameLocal": "ನವಲಗುಂದ"
+  },
+  {
+    "districtCode": "545",
+    "districtNameEnglish": "Mysuru",
+    "talukCode": "5569",
+    "nameEnglish": "Piriyapatna",
+    "nameLocal": "ಪೆರಿಯಾಪಟ್ಟಣ"
+  },
+  {
+    "districtCode": "537",
+    "districtNameEnglish": "Gadag",
+    "talukCode": "5469",
+    "nameEnglish": "Ron",
+    "nameLocal": "ರೋಣ"
+  },
+  {
+    "districtCode": "539",
+    "districtNameEnglish": "Hassan",
+    "talukCode": "5553",
+    "nameEnglish": "Sakleshpur",
+    "nameLocal": "ಸಕಲೇಶಪುರ"
+  },
+  {
+    "districtCode": "635",
+    "districtNameEnglish": "Yadgir",
+    "talukCode": "5588",
+    "nameEnglish": "Shahpur",
+    "nameLocal": "ಶಾಹಪುರ"
+  },
+  {
+    "districtCode": "547",
+    "districtNameEnglish": "Shivamogga",
+    "talukCode": "5520",
+    "nameEnglish": "Shivamogga",
+    "nameLocal": "ಶಿವಮೊಗ್ಗ"
+  },
+  {
+    "districtCode": "530",
+    "districtNameEnglish": "Vijayapura",
+    "talukCode": "5451",
+    "nameEnglish": "Sindgi",
+    "nameLocal": "ಸಿಂದಗಿ"
+  },
+  {
+    "districtCode": "548",
+    "districtNameEnglish": "Tumakuru",
+    "talukCode": "5533",
+    "nameEnglish": "Sira",
+    "nameLocal": "ಸಿರಾ"
+  },
+  {
+    "districtCode": "546",
+    "districtNameEnglish": "Raichur",
+    "talukCode": "7097",
+    "nameEnglish": "Sirwar",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "530",
+    "districtNameEnglish": "Vijayapura",
+    "talukCode": "7073",
+    "nameEnglish": "Talikoti",
+    "nameLocal": ""
+  },
+  {
+    "districtCode": "532",
+    "districtNameEnglish": "Chikkamagaluru",
+    "talukCode": "5528",
+    "nameEnglish": "Tarikere",
+    "nameLocal": "ತರಿಕೆರೆ"
+  },
+  {
+    "districtCode": "548",
+    "districtNameEnglish": "Tumakuru",
+    "talukCode": "5540",
+    "nameEnglish": "Turuvekere",
+    "nameLocal": "ತುರವೇಕೆರೆ"
+  },
+  {
+    "districtCode": "530",
+    "districtNameEnglish": "Vijayapura",
+    "talukCode": "5449",
+    "nameEnglish": "Vijayapura",
+    "nameLocal": "ವಿಜಯಾಪುರ"
+  },
+  {
+    "districtCode": "635",
+    "districtNameEnglish": "Yadgir",
+    "talukCode": "5589",
+    "nameEnglish": "Yadgir",
+    "nameLocal": "ಯಾದಗಿರಿ"
+  }
+]
